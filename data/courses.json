@@ -166,7 +166,7 @@
     "title": "Current Developments in Auditing Research",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -182,7 +182,7 @@
     "title": "Current Developments in Accounting Research - Managerial",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -247,7 +247,7 @@
     "title": "Current Developments in Auditing Research",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -366,14 +366,6 @@
     "title": "CPA Financial Risk Management",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "ACCT5947",
-    "title": "CPA Digital Finance",
-    "uoc": 6,
-    "terms": [
       "T1",
       "T2"
     ]
@@ -409,7 +401,7 @@
     "title": "Current Developments in Accounting Research - Managerial",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -417,7 +409,7 @@
     "title": "Management Control Systems in Contemporary Contexts",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -490,7 +482,6 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
       "T3"
     ]
   },
@@ -719,9 +710,7 @@
     "code": "ACTL4307",
     "title": "Advanced Generative AI for Actuaries",
     "uoc": 6,
-    "terms": [
-      "T3"
-    ]
+    "terms": []
   },
   {
     "code": "ACTL5000",
@@ -1029,7 +1018,7 @@
     "title": "Designing the Experience: Exhibitions and Beyond",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -1175,7 +1164,7 @@
   },
   {
     "code": "AGSM6234",
-    "title": "Data Analytics and Decision-making",
+    "title": "Data Analytics, AI and Decision-making",
     "uoc": 6,
     "terms": [
       "T1",
@@ -1272,17 +1261,16 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
     "code": "AGSM9150",
-    "title": "Digital Innovation",
+    "title": "Digital and AI Innovation Management",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -1291,7 +1279,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T3"
     ]
   },
   {
@@ -1306,7 +1294,7 @@
   },
   {
     "code": "AGSM9154",
-    "title": "Managing with Digital Technology",
+    "title": "Digital and AI Enterprise Management",
     "uoc": 6,
     "terms": [
       "T1",
@@ -1319,7 +1307,7 @@
     "title": "Entrepreneurship and Innovation",
     "uoc": 6,
     "terms": [
-      "T2",
+      "T1",
       "T3"
     ]
   },
@@ -1345,7 +1333,7 @@
     "title": "Decarbonisation and Transition to Clean Energy",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -1353,7 +1341,7 @@
     "title": "Sustainability Governance, Regulation and Reporting",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -1361,7 +1349,7 @@
     "title": "Sustainable Value Chains and Business Models",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -1372,6 +1360,22 @@
       "T1",
       "T2",
       "T3"
+    ]
+  },
+  {
+    "code": "AGSM9166",
+    "title": "Financing the Energy Transition",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "AGSM9167",
+    "title": "Value Creation in Global Energy Markets",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -1399,14 +1403,6 @@
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "AGSM9583",
-    "title": "Sustainability Study Tour",
-    "uoc": 6,
-    "terms": [
-      "T2C"
     ]
   },
   {
@@ -1637,6 +1633,14 @@
     ]
   },
   {
+    "code": "ARCH1481",
+    "title": "Critical Review of Literature",
+    "uoc": 12,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "ARCH1483",
     "title": "Honours Thesis",
     "uoc": 18,
@@ -1738,6 +1742,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "ARCH7216",
+    "title": "Designing Diversity: Architecture and Urbanism in a Multicultural Context",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -2111,6 +2123,7 @@
     "title": "Japanese 1",
     "uoc": 6,
     "terms": [
+      "U1",
       "T1",
       "T2"
     ]
@@ -2158,7 +2171,7 @@
   },
   {
     "code": "ARTS1720",
-    "title": "Games Studies",
+    "title": "Game Studies",
     "uoc": 6,
     "terms": [
       "T3"
@@ -2311,7 +2324,7 @@
   },
   {
     "code": "ARTS2042",
-    "title": "The Business of Literature",
+    "title": "The Hidden Life of Literature",
     "uoc": 6,
     "terms": [
       "T3"
@@ -2503,19 +2516,19 @@
     ]
   },
   {
-    "code": "ARTS2244",
-    "title": "The Animal: Worker, Wild, Extinct?",
+    "code": "ARTS2248",
+    "title": "Disasters and Society",
     "uoc": 6,
     "terms": [
       "T2"
     ]
   },
   {
-    "code": "ARTS2248",
-    "title": "Disasters and Society",
+    "code": "ARTS2249",
+    "title": "Environmental Philosophy",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -2532,6 +2545,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "ARTS2279",
+    "title": "Recording the Past: From Oral History to Documentary Making",
+    "uoc": 6,
+    "terms": [
+      "T2C"
     ]
   },
   {
@@ -2575,6 +2596,14 @@
     ]
   },
   {
+    "code": "ARTS2290",
+    "title": "European Empires, from Conquest to Collapse to the Present Day",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ARTS2360",
     "title": "Knowledge and Reality",
     "uoc": 6,
@@ -2603,7 +2632,7 @@
     "title": "Thinking Through Art",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -2647,6 +2676,14 @@
     ]
   },
   {
+    "code": "ARTS2390",
+    "title": "The Making of the Modern Middle East",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "ARTS2450",
     "title": "Chinese 3 for Non-Background Speakers",
     "uoc": 6,
@@ -2676,14 +2713,6 @@
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "ARTS2457",
-    "title": "China Imagined and Perceived",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -2751,19 +2780,19 @@
     ]
   },
   {
-    "code": "ARTS2482",
-    "title": "French Cinema and Society",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "ARTS2485",
-    "title": "Exploring French Linguistics",
+    "code": "ARTS2486",
+    "title": "The French Speaking World",
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "ARTS2488",
+    "title": "French Food and Society",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -2788,6 +2817,14 @@
     "uoc": 6,
     "terms": [
       "U1"
+    ]
+  },
+  {
+    "code": "ARTS2550",
+    "title": "German Culture Through Film",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -2828,6 +2865,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "ARTS2639",
+    "title": "From Fiction to Destination: Content Tourism in Japan",
+    "uoc": 6,
+    "terms": [
+      "U1"
     ]
   },
   {
@@ -2903,6 +2948,14 @@
     ]
   },
   {
+    "code": "ARTS2721",
+    "title": "The Politics of Gaming",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ARTS2751",
     "title": "International Development",
     "uoc": 6,
@@ -2947,7 +3000,7 @@
     "title": "Europe's Age of Catastrophe, 1914-1945",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -2987,7 +3040,6 @@
     "title": "Australian Politics",
     "uoc": 6,
     "terms": [
-      "T2C",
       "T3"
     ]
   },
@@ -3020,7 +3072,7 @@
     "title": "Sex, Human Rights and Justice",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -3146,6 +3198,14 @@
     ]
   },
   {
+    "code": "ARTS3037",
+    "title": "Is This a Joke? Laughter and Literature",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "ARTS3039",
     "title": "Jane Austen in Context",
     "uoc": 6,
@@ -3190,7 +3250,7 @@
     "title": "Film in the Media Landscape",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -3214,7 +3274,7 @@
     "title": "Cinemas and Cultures",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -3222,7 +3282,7 @@
     "title": "Issues in Film Styles and Aesthetics",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -3247,14 +3307,6 @@
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "ARTS3102",
-    "title": "Philip II and Alexander III (the Great)",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -3295,14 +3347,6 @@
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "ARTS3216",
-    "title": "Chinese Media: Politics, Culture and Society",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -3362,19 +3406,19 @@
     ]
   },
   {
+    "code": "ARTS3283",
+    "title": "Roman Emperors: From Augustus to Nero",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "ARTS3289",
     "title": "Documentary Film and History",
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "ARTS3290",
-    "title": "European Empires, from Conquest to Collapse to the Present Day",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -3394,16 +3438,40 @@
     ]
   },
   {
-    "code": "ARTS3360",
-    "title": "Examining Pivotal Texts",
+    "code": "ARTS3298",
+    "title": "A History of Human Trafficking: From Slavery and Indenture to Migrant Smuggling",
     "uoc": 6,
     "terms": [
       "T1"
     ]
   },
   {
+    "code": "ARTS3299",
+    "title": "Law, Empire, and the Making of the Global Order",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "ARTS3360",
+    "title": "Examining Pivotal Texts",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "ARTS3367",
     "title": "Philosophy of Mind and Psychology",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "ARTS3368",
+    "title": "Modern European Philosophy",
     "uoc": 6,
     "terms": [
       "T3"
@@ -3431,14 +3499,6 @@
     "uoc": 6,
     "terms": [
       "T3A"
-    ]
-  },
-  {
-    "code": "ARTS3380",
-    "title": "Advanced Topics in Social Philosophy",
-    "uoc": 6,
-    "terms": [
-      "T3"
     ]
   },
   {
@@ -3506,14 +3566,6 @@
     ]
   },
   {
-    "code": "ARTS3463",
-    "title": "City and Chinese Culture",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "ARTS3480",
     "title": "French 5",
     "uoc": 6,
@@ -3530,16 +3582,16 @@
     ]
   },
   {
-    "code": "ARTS3482",
-    "title": "French for Thought",
+    "code": "ARTS3483",
+    "title": "French with a Purpose",
     "uoc": 6,
     "terms": [
       "T2"
     ]
   },
   {
-    "code": "ARTS3490",
-    "title": "Advanced French Conversation",
+    "code": "ARTS3491",
+    "title": "French Food and Society",
     "uoc": 6,
     "terms": [
       "T1"
@@ -3590,8 +3642,7 @@
     "title": "Cultures of Resistance: Latin American Responses to Colonialism",
     "uoc": 6,
     "terms": [
-      "U1",
-      "T3"
+      "U1"
     ]
   },
   {
@@ -3627,6 +3678,22 @@
     ]
   },
   {
+    "code": "ARTS3636",
+    "title": "Japan Unveiled: Experiential Learning Project",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "ARTS3638",
+    "title": "Learning Japanese through Manga and Anime",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ARTS3639",
     "title": "Japan in Popular Culture",
     "uoc": 6,
@@ -3640,22 +3707,6 @@
     "uoc": 6,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "ARTS3641",
-    "title": "Exploring advanced communication in Japanese",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "ARTS3643",
-    "title": "Learning Japanese through Current Issues",
-    "uoc": 6,
-    "terms": [
-      "T3"
     ]
   },
   {
@@ -3675,19 +3726,19 @@
     ]
   },
   {
-    "code": "ARTS3662",
-    "title": "Korean Popular Culture and Language",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "ARTS3665",
-    "title": "Korean Interpreting",
+    "code": "ARTS3664",
+    "title": "Korean Translation",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "ARTS3667",
+    "title": "Korean Language and Contemporary Society",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -3739,19 +3790,19 @@
     ]
   },
   {
-    "code": "ARTS3780",
-    "title": "Contemporary Germany: History, Politics, Society",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "ARTS3783",
     "title": "Great, Emerging and Declining Powers in the Contemporary World",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "ARTS3786",
+    "title": "Confronting the Past in Contemporary Europe",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -3783,7 +3834,7 @@
     "title": "Global Environmental Politics",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -3819,6 +3870,14 @@
     ]
   },
   {
+    "code": "ARTS3850",
+    "title": "Security in Asia: Politics Meets Economics",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ARTS3870",
     "title": "Intimacy and Relationships: Social Perspectives, Critical Questions",
     "uoc": 6,
@@ -3840,6 +3899,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "ARTS3876",
+    "title": "Health and the Social",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -4570,6 +4637,7 @@
     "title": "Research Specialisation",
     "uoc": 6,
     "terms": [
+      "U1R",
       "T1",
       "T2",
       "T3"
@@ -4591,7 +4659,7 @@
     "title": "Personalised English Language Enhancement for HDR",
     "uoc": 0,
     "terms": [
-      "T2",
+      "T1",
       "T3"
     ]
   },
@@ -4640,20 +4708,11 @@
     ]
   },
   {
-    "code": "ATOM3001",
-    "title": "Nuclear Reactor Coolants",
+    "code": "ATOM2000",
+    "title": "Introduction to Atomic Energy",
     "uoc": 6,
     "terms": [
-      "T2C"
-    ]
-  },
-  {
-    "code": "ATOM9910",
-    "title": "Special Topic in Nuclear Engineering",
-    "uoc": 6,
-    "terms": [
-      "T3",
-      "T1C"
+      "T2"
     ]
   },
   {
@@ -4681,6 +4740,14 @@
     ]
   },
   {
+    "code": "ATSI2011",
+    "title": "Indigenous Political Activism in 20th Century Australia",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "ATSI2014",
     "title": "Indigenous People and Public Policy",
     "uoc": 6,
@@ -4701,7 +4768,7 @@
     "title": "Gender, sexuality, and colonialisms",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -4710,6 +4777,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "ATSI3005",
+    "title": "Race and Colonialism",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -4723,6 +4798,22 @@
   {
     "code": "ATSI3017",
     "title": "Indigenous Resistance and Self-Determination in 19th Century Australia",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "ATSI4001",
+    "title": "Advanced Indigenous Studies: Issues and Debates",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "ATSI4003",
+    "title": "Research Design in Indigenous Studies",
     "uoc": 6,
     "terms": [
       "T1"
@@ -4782,7 +4873,7 @@
   },
   {
     "code": "ATSI7006",
-    "title": "Pre-Teacher Education Program (Secondary) (Indigenous)",
+    "title": "Pre-Teacher Education Program (Indigenous)",
     "uoc": 12,
     "terms": [
       "T3C"
@@ -4832,6 +4923,14 @@
     "uoc": 12,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "AVIA1201",
+    "title": "Aviation Law and Regulation",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -4947,14 +5046,6 @@
     ]
   },
   {
-    "code": "AVIA2401",
-    "title": "Aviation Law and Regulations",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "AVIA2501",
     "title": "Airline Marketing Strategies",
     "uoc": 6,
@@ -5003,10 +5094,13 @@
     ]
   },
   {
-    "code": "AVIA2910",
-    "title": "Air Transport: Economics and the Environment",
+    "code": "AVIA3005",
+    "title": "Multi-Crew Cooperation",
     "uoc": 6,
-    "terms": []
+    "terms": [
+      "U1",
+      "T3"
+    ]
   },
   {
     "code": "AVIA3011",
@@ -5078,10 +5172,10 @@
   },
   {
     "code": "AVIA3125",
-    "title": "Drone Entrepreneurship",
+    "title": "Hard Tech: Lab to Market",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -5089,6 +5183,7 @@
     "title": "Aviation Work Placement 1",
     "uoc": 6,
     "terms": [
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -5107,6 +5202,7 @@
     "title": "Aviation Work Placement 2",
     "uoc": 6,
     "terms": [
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -5181,11 +5277,31 @@
     ]
   },
   {
+    "code": "AVIA4006",
+    "title": "Aviation Honours Thesis",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "AVIA4012",
+    "title": "Aviation Honours Thesis",
+    "uoc": 12,
+    "terms": [
+      "T1",
+      "T2",
+      "T3"
+    ]
+  },
+  {
     "code": "AVIA5001",
     "title": "Law and Regulations in Aviation",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -5241,7 +5357,6 @@
     "title": "Safety Management Systems",
     "uoc": 6,
     "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -5284,6 +5399,30 @@
     "uoc": 6,
     "terms": [
       "T1",
+      "T3"
+    ]
+  },
+  {
+    "code": "AVIA5031",
+    "title": "Sustainable and Advanced Aviation",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "AVIA5032",
+    "title": "Practical Data Analytics for Aviation Managers",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "AVIA5033",
+    "title": "Airline Marketing and Distribution",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -5498,7 +5637,7 @@
   },
   {
     "code": "BABS3199",
-    "title": "Biotechnology and Biomolecular Sciences Work Placement 1",
+    "title": "BABS Work Placement 1",
     "uoc": 6,
     "terms": [
       "U1",
@@ -5554,10 +5693,28 @@
   },
   {
     "code": "BABS3631",
-    "title": "Biotechnology and Bioengineering (Advanced)",
+    "title": "Biotechnology & Bioengineering Advanced",
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "BABS4506",
+    "title": "Biotechnology and Biomolecular Sciences Honours Thesis",
+    "uoc": 6,
+    "terms": [
+      "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "BABS4512",
+    "title": "Biotechnology and Biomolecular Sciences Honours Thesis",
+    "uoc": 12,
+    "terms": [
+      "T2",
+      "T3"
     ]
   },
   {
@@ -5765,8 +5922,24 @@
     ]
   },
   {
+    "code": "BEIL6006",
+    "title": "Heritage Planning",
+    "uoc": 6,
+    "terms": [
+      "T3C"
+    ]
+  },
+  {
     "code": "BEIL6007",
     "title": "International Study Tour",
+    "uoc": 6,
+    "terms": [
+      "T3C"
+    ]
+  },
+  {
+    "code": "BEIL6011",
+    "title": "Street Life Studies: Cambodia",
     "uoc": 6,
     "terms": [
       "T3C"
@@ -5777,7 +5950,6 @@
     "title": "BE Nomad",
     "uoc": 6,
     "terms": [
-      "T3",
       "T3C"
     ]
   },
@@ -5870,6 +6042,22 @@
     ]
   },
   {
+    "code": "BENV2255",
+    "title": "Architecture in Sydney",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "BENV2260",
+    "title": "Human Machine Interaction",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "BENV2270",
     "title": "Construction Robotics",
     "uoc": 6,
@@ -5918,6 +6106,14 @@
     ]
   },
   {
+    "code": "BENV6713",
+    "title": "Architectural Spatialisation",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "BENV7020",
     "title": "Research Design",
     "uoc": 6,
@@ -5940,6 +6136,14 @@
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "BENV7502",
+    "title": "Geodesign",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -6109,13 +6313,52 @@
     ]
   },
   {
+    "code": "BIOM2300",
+    "title": "Biomaterials and Cell Technologies",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "BIOM2600",
+    "title": "Bioelectronics and Physiological Measurement",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "BIOM2601",
+    "title": "Biomedical Instrumentation",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "BIOM2700",
+    "title": "Biomedical Data Analysis",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "BIOM4001",
+    "title": "Research Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "BIOM4951",
     "title": "Research Thesis A",
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -6193,7 +6436,8 @@
     "title": "Biomaterials and Cell Technologies",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T3"
     ]
   },
   {
@@ -6364,6 +6608,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "BIOP3001",
+    "title": "Biophysics of Cellular and Molecular Systems",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -6622,7 +6874,7 @@
   },
   {
     "code": "BLDG1024",
-    "title": "Construction and Property Economics",
+    "title": "Construction & Property Economics",
     "uoc": 6,
     "terms": [
       "T3"
@@ -6638,7 +6890,7 @@
   },
   {
     "code": "BLDG2012",
-    "title": "Construction and Property Law",
+    "title": "Construction & Property Law",
     "uoc": 6,
     "terms": [
       "T2"
@@ -6792,22 +7044,23 @@
     ]
   },
   {
+    "code": "CDEV2100",
+    "title": "Volunteering, Societal Impact, and Professional Identity",
+    "uoc": 6,
+    "terms": [
+      "T2",
+      "T3"
+    ]
+  },
+  {
     "code": "CDEV3000",
-    "title": "Practice of Work",
+    "title": "Interdisciplinary Partner Project",
     "uoc": 6,
     "terms": [
       "U1",
       "T1",
       "T2",
       "T3"
-    ]
-  },
-  {
-    "code": "CDEV3001",
-    "title": "WIL Experience Term",
-    "uoc": 12,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -6822,44 +7075,16 @@
     ]
   },
   {
-    "code": "CDEV3013",
-    "title": "Experience Term",
-    "uoc": 12,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "CDEV3101",
-    "title": "Practice of Work (Canberra)",
-    "uoc": 6,
-    "terms": [
-      "U2"
-    ]
-  },
-  {
-    "code": "CDEV3300",
-    "title": "Global Practice of Work",
-    "uoc": 6,
-    "terms": [
-      "T2",
-      "T2C"
-    ]
-  },
-  {
     "code": "CDEV3400",
     "title": "WIL Placement",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3",
-      "T3C"
+      "T3"
     ]
   },
   {
     "code": "CDEV3500",
-    "title": "Future Leader Lab",
+    "title": "Sustainability and Innovation Lab",
     "uoc": 6,
     "terms": [
       "U1",
@@ -6870,7 +7095,7 @@
   },
   {
     "code": "CDEV6000",
-    "title": "Partnered Work Project",
+    "title": "Interdisciplinary Partner Project",
     "uoc": 6,
     "terms": [
       "U1",
@@ -6880,21 +7105,24 @@
     ]
   },
   {
-    "code": "CDEV6200",
-    "title": "Global Partnered Work Project",
-    "uoc": 6,
-    "terms": [
-      "T2",
-      "T2C"
-    ]
-  },
-  {
-    "code": "CDEV6500",
-    "title": "Future Leader Lab",
+    "code": "CDEV6400",
+    "title": "Professional Internship",
     "uoc": 6,
     "terms": [
       "U1",
       "T1",
+      "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "CDEV6500",
+    "title": "Sustainability and Innovation Lab",
+    "uoc": 6,
+    "terms": [
+      "U1",
+      "T1",
+      "T2C",
       "T3"
     ]
   },
@@ -7028,6 +7256,14 @@
     ]
   },
   {
+    "code": "CEIC4002",
+    "title": "Research Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "CEIC4007",
     "title": "Product Design Project Thesis A",
     "uoc": 6,
@@ -7081,7 +7317,6 @@
     "title": "Research Thesis Extension",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -7235,15 +7470,6 @@
       "T1",
       "T2",
       "T3"
-    ]
-  },
-  {
-    "code": "CEIC9953",
-    "title": "Advanced Research Thesis C",
-    "uoc": 6,
-    "terms": [
-      "U1",
-      "T1"
     ]
   },
   {
@@ -7559,6 +7785,7 @@
     "uoc": 12,
     "terms": [
       "U1R",
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -7570,8 +7797,17 @@
     "uoc": 6,
     "terms": [
       "U1R",
+      "U1",
       "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "CHEN6701",
+    "title": "Advanced Reaction Engineering",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -7804,15 +8040,15 @@
   },
   {
     "code": "COMD5004",
-    "title": "Climate Change Adaptation and Development",
+    "title": "Climate Change Adaptation & Development",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
     "code": "COMM0999",
-    "title": "my BCom Blueprint",
+    "title": "my BCom Homeroom",
     "uoc": 0,
     "terms": [
       "T1",
@@ -7930,14 +8166,15 @@
   },
   {
     "code": "COMM1999",
-    "title": "my BCom First Year Portfolio",
+    "title": "myBCom Concourse",
     "uoc": 0,
     "terms": [
       "T1",
       "T1C",
       "T2",
       "T2C",
-      "T3"
+      "T3",
+      "T3C"
     ]
   },
   {
@@ -7953,7 +8190,7 @@
   },
   {
     "code": "COMM2222",
-    "title": "Industry Experience Program",
+    "title": "Professional Internship Experience",
     "uoc": 6,
     "terms": [
       "U1",
@@ -7964,7 +8201,7 @@
   },
   {
     "code": "COMM2233",
-    "title": "Industry Consulting Project",
+    "title": "Consulting Project Experience",
     "uoc": 6,
     "terms": [
       "T1",
@@ -7974,7 +8211,7 @@
   },
   {
     "code": "COMM2244",
-    "title": "Future of Work Project",
+    "title": "Industry Project Experience",
     "uoc": 6,
     "terms": [
       "T1",
@@ -8013,7 +8250,7 @@
     "title": "Leading Change for Sustainability and Social Impact",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -8051,8 +8288,8 @@
     "title": "Synthesis of Learning Experience",
     "uoc": 0,
     "terms": [
-      "U1",
       "T1C",
+      "T2",
       "T2C",
       "T3C"
     ]
@@ -8088,6 +8325,22 @@
     ]
   },
   {
+    "code": "COMM3614",
+    "title": "AI in Action",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "COMM3624",
+    "title": "AI in Business and Society Capstone",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "COMM3900",
     "title": "Business Sustainability and Social Impact Capstone Project",
     "uoc": 6,
@@ -8097,7 +8350,7 @@
   },
   {
     "code": "COMM3999",
-    "title": "my BCom Graduation Portfolio",
+    "title": "my BCom Launchpad",
     "uoc": 0,
     "terms": [
       "U1",
@@ -8140,7 +8393,7 @@
   },
   {
     "code": "COMM5008",
-    "title": "Enterprise Skills",
+    "title": "Entrepreneurial Work Experience",
     "uoc": 6,
     "terms": [
       "T1",
@@ -8168,7 +8421,7 @@
   },
   {
     "code": "COMM5022",
-    "title": "Industry Experience Program",
+    "title": "Professional Internship Experience",
     "uoc": 6,
     "terms": [
       "U1",
@@ -8197,7 +8450,7 @@
   },
   {
     "code": "COMM5044",
-    "title": "Future of Work Project",
+    "title": "Industry Project Experience",
     "uoc": 6,
     "terms": [
       "T1",
@@ -8227,7 +8480,7 @@
     "title": "Leading Change for Sustainability",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -8294,14 +8547,6 @@
     ]
   },
   {
-    "code": "COMM5707",
-    "title": "Social Impact Field Project",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "COMM5709",
     "title": "Corporate Responsibility and Accountability",
     "uoc": 6,
@@ -8320,7 +8565,7 @@
   },
   {
     "code": "COMM5713",
-    "title": "Collaboration for Social Impact",
+    "title": "Collaboration and Policy Making for Social Impact",
     "uoc": 6,
     "terms": [
       "T3"
@@ -8336,13 +8581,10 @@
   },
   {
     "code": "COMM5999",
-    "title": "my MCom Graduate Portfolio",
+    "title": "myMCom Graduate Portfolio",
     "uoc": 0,
     "terms": [
-      "U1",
-      "T1",
-      "T2",
-      "T3"
+      "U1"
     ]
   },
   {
@@ -8418,14 +8660,6 @@
     ]
   },
   {
-    "code": "COMP1010",
-    "title": "The Art of Computing",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "COMP1337",
     "title": "Foundations of Cyber Security",
     "uoc": 6,
@@ -8495,6 +8729,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "COMP2121",
+    "title": "Microprocessors and Interfacing",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -8653,6 +8895,14 @@
     ]
   },
   {
+    "code": "COMP3443",
+    "title": "Web Application Security and Testing",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "COMP3445",
     "title": "Digital Forensics",
     "uoc": 6,
@@ -8686,7 +8936,7 @@
   },
   {
     "code": "COMP3601",
-    "title": "Design Project A",
+    "title": "Embedded Systems Design Project",
     "uoc": 6,
     "terms": [
       "T3"
@@ -8739,6 +8989,14 @@
     ]
   },
   {
+    "code": "COMP3959",
+    "title": "Cyber Security Workshop 3 - Capstone",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "COMP4128",
     "title": "Programming Challenges",
     "uoc": 6,
@@ -8763,6 +9021,14 @@
     ]
   },
   {
+    "code": "COMP4336",
+    "title": "Mobile Data Networking",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "COMP4337",
     "title": "Securing Fixed and Wireless Networks",
     "uoc": 6,
@@ -8775,7 +9041,7 @@
     "title": "Knowledge Representation and Reasoning",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -8788,7 +9054,7 @@
   },
   {
     "code": "COMP4601",
-    "title": "Design Project B",
+    "title": "Hardware Acceleration Design Project",
     "uoc": 6,
     "terms": [
       "T2"
@@ -8804,13 +9070,28 @@
     ]
   },
   {
+    "code": "COMP4930",
+    "title": "Research Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "COMP4940",
+    "title": "Computer Science Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "COMP4951",
     "title": "Research Thesis A",
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -8893,7 +9174,7 @@
     "title": "Security Engineering and Cyber Security",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -8973,7 +9254,7 @@
     "title": "Extended Security Engineering and Cyber Security",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -8993,21 +9274,12 @@
     ]
   },
   {
-    "code": "COMP6991",
-    "title": "Solving Modern Programming Problems with Rust",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "COMP9020",
     "title": "Foundations of Computer Science",
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -9064,6 +9336,14 @@
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "COMP9111",
+    "title": "Foundations of Formal Methods",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -9192,7 +9472,7 @@
     "title": "Data Services Engineering",
     "uoc": 6,
     "terms": [
-      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -9212,6 +9492,14 @@
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "COMP9336",
+    "title": "Mobile Data Networking",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -9276,6 +9564,14 @@
     ]
   },
   {
+    "code": "COMP9447",
+    "title": "Security Engineering Workshop",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "COMP9511",
     "title": "Human Computer Interaction",
     "uoc": 6,
@@ -9315,6 +9611,7 @@
     "uoc": 6,
     "terms": [
       "T1",
+      "T2",
       "T3"
     ]
   },
@@ -9492,6 +9789,14 @@
     ]
   },
   {
+    "code": "CRIM2034",
+    "title": "Crime, Politics and the Media",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "CRIM2037",
     "title": "Explaining Punishment",
     "uoc": 6,
@@ -9505,14 +9810,6 @@
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "CRIM2041",
-    "title": "Crime and Punishment in Historical Perspective",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -9533,19 +9830,27 @@
     ]
   },
   {
+    "code": "CRIM3011",
+    "title": "Crime Prevention Policy",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "CRIM3012",
     "title": "Violence and Victimisation",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
-    "code": "CRIM3019",
-    "title": "Restorative Justice",
+    "code": "CRIM3015",
+    "title": "State Crime and Human Rights",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -9595,14 +9900,6 @@
     "uoc": 6,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "CRIM3040",
-    "title": "Criminological Aspects of Cyber Security",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -9809,6 +10106,22 @@
     ]
   },
   {
+    "code": "CVEN4032",
+    "title": "Higher Honours Thesis A",
+    "uoc": 12,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "CVEN4040",
+    "title": "Research Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "CVEN4050",
     "title": "Thesis A",
     "uoc": 6,
@@ -9837,7 +10150,7 @@
     "title": "Engineering Contracts",
     "uoc": 6,
     "terms": [
-      "T2"
+      "U1"
     ]
   },
   {
@@ -9878,6 +10191,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "CVEN4206",
+    "title": "Imaging the Earth and Beyond",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -9970,13 +10291,28 @@
     ]
   },
   {
+    "code": "CVEN4706",
+    "title": "Air Quality and Pollution",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "CVEN4801",
+    "title": "Intelligent Systems in Civil and Environmental Engineering",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "CVEN4951",
     "title": "Research Thesis A",
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -10005,8 +10341,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -10099,8 +10434,7 @@
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -10188,8 +10522,8 @@
     ]
   },
   {
-    "code": "CVEN9526",
-    "title": "Earthquake Engineering and Foundation Dynamics",
+    "code": "CVEN9531",
+    "title": "Unsaturated Soil Mechanics",
     "uoc": 6,
     "terms": [
       "T2"
@@ -10225,14 +10559,6 @@
     "uoc": 6,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "CVEN9630",
-    "title": "Groundwater Hydrology and Resources Analysis",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -10300,8 +10626,8 @@
     ]
   },
   {
-    "code": "CVEN9744",
-    "title": "Civil Engineering Practices",
+    "code": "CVEN9743",
+    "title": "Construction Engineering Practices",
     "uoc": 6,
     "terms": [
       "T2"
@@ -10460,6 +10786,14 @@
     ]
   },
   {
+    "code": "CVEN9931",
+    "title": "Masters Project A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "DART1100",
     "title": "Studio Art Practice 1",
     "uoc": 6,
@@ -10541,11 +10875,28 @@
     ]
   },
   {
+    "code": "DART1142",
+    "title": "Printmaking: Lithography",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "DART1150",
     "title": "Sculpture 1: Foundations",
     "uoc": 6,
     "terms": [
+      "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "DART1151",
+    "title": "Performance Art",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -10572,6 +10923,14 @@
     "terms": [
       "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "DART1211",
+    "title": "Expanded Animation",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -10620,6 +10979,8 @@
     "title": "Game Design 1",
     "uoc": 6,
     "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -10821,13 +11182,15 @@
   },
   {
     "code": "DART2251",
-    "title": "Real-Time Production",
+    "title": "Virtual Production",
     "uoc": 6,
-    "terms": []
+    "terms": [
+      "T3"
+    ]
   },
   {
     "code": "DART2252",
-    "title": "Generative AI for Artists",
+    "title": "Art and Computation",
     "uoc": 6,
     "terms": [
       "T3"
@@ -10844,6 +11207,22 @@
   {
     "code": "DART2261",
     "title": "Game Art 3",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "DART2270",
+    "title": "Game Design 2",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "DART2271",
+    "title": "Game Design 3",
     "uoc": 6,
     "terms": [
       "T2"
@@ -11040,7 +11419,7 @@
     "title": "World Biennales: Field Trip",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2C"
     ]
   },
   {
@@ -11142,8 +11521,7 @@
     "title": "Motion Capture Studio",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -11230,10 +11608,20 @@
     ]
   },
   {
+    "code": "DATA3002",
+    "title": "Data Visualisation",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T3"
+    ]
+  },
+  {
     "code": "DATA3199",
     "title": "Data Science IT Placement 3B (Co-op)",
     "uoc": 12,
     "terms": [
+      "T2",
       "T3"
     ]
   },
@@ -11308,6 +11696,7 @@
     "title": "Ceramic Design: Wheel Throwing",
     "uoc": 6,
     "terms": [
+      "T1",
       "T2"
     ]
   },
@@ -11380,7 +11769,7 @@
     "title": "Drawing for Design",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -11673,14 +12062,6 @@
     ]
   },
   {
-    "code": "DDES3190",
-    "title": "Mapping and Design Laboratory (mad.lab)",
-    "uoc": 6,
-    "terms": [
-      "T3C"
-    ]
-  },
-  {
     "code": "DDES3201",
     "title": "Design History and Theory 3",
     "uoc": 6,
@@ -11792,7 +12173,6 @@
     "title": "Textiles: Contemporary Studio",
     "uoc": 6,
     "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -11885,6 +12265,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "DDES9162",
+    "title": "Leadership and Interdisciplinary Teams",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -11991,14 +12379,6 @@
     ]
   },
   {
-    "code": "DESN3000",
-    "title": "Strategic Design Innovation",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "DIET1001",
     "title": "Introduction to Dietetics and Food Innovation",
     "uoc": 6,
@@ -12027,7 +12407,8 @@
     "title": "Farm to Fork 1",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T2"
     ]
   },
   {
@@ -12115,6 +12496,16 @@
     "title": "Clinical Dietetics and Counselling 3",
     "uoc": 6,
     "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "DIET5001",
+    "title": "Dietetics Placement",
+    "uoc": 8,
+    "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -12283,6 +12674,7 @@
     "title": "Introduction to Landscape Architecture and Analysis",
     "uoc": 6,
     "terms": [
+      "GD2",
       "GD3"
     ]
   },
@@ -12452,7 +12844,6 @@
     "uoc": 6,
     "terms": [
       "GD1",
-      "GD2",
       "GD3"
     ]
   },
@@ -12472,7 +12863,6 @@
     "uoc": 6,
     "terms": [
       "GD1",
-      "GD2",
       "GD3"
     ]
   },
@@ -12899,7 +13289,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -12908,7 +13299,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -12916,6 +13308,8 @@
     "title": "Thesis (Business Economics) C",
     "uoc": 12,
     "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -12925,7 +13319,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -12954,7 +13349,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -12963,7 +13359,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -12971,6 +13368,8 @@
     "title": "Thesis (Econometrics) C",
     "uoc": 12,
     "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -13139,7 +13538,7 @@
     "title": "International Macroeconomics",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -13434,6 +13833,14 @@
     ]
   },
   {
+    "code": "EDST2094",
+    "title": "Communication Skills for Teachers",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "EDST2112",
     "title": "Early Learning of Mathematics",
     "uoc": 6,
@@ -13450,6 +13857,14 @@
     ]
   },
   {
+    "code": "EDST2990",
+    "title": "Problem Solving in Mathematics",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "EDST3179",
     "title": "Mathematics 1 (K-2)",
     "uoc": 6,
@@ -13460,6 +13875,14 @@
   {
     "code": "EDST3182",
     "title": "Early Reading Instruction",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "EDST3200",
+    "title": "Understanding and Responding to Texts (Years 3 - 6)",
     "uoc": 6,
     "terms": [
       "T1"
@@ -13530,6 +13953,30 @@
     ]
   },
   {
+    "code": "EDST4185",
+    "title": "Personal Development, Health and Physical Education (K-6)",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "EDST4221",
+    "title": "Language Awareness for Teaching EAL/D Students",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "EDST4222",
+    "title": "Differentiation in English for Diverse Learners",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "EDST4501",
     "title": "Education Honours",
     "uoc": 6,
@@ -13590,8 +14037,41 @@
     ]
   },
   {
+    "code": "EDST4991",
+    "title": "Reimagining Mathematics Education",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "EDST5024",
+    "title": "Effective Communication in Education Contexts",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "EDST5031",
+    "title": "Research Methods 1",
+    "uoc": 6,
+    "terms": [
+      "T2",
+      "T3"
+    ]
+  },
+  {
     "code": "EDST5033",
     "title": "Research Methods 2",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "EDST5035",
+    "title": "Current Issues in Education 1",
     "uoc": 6,
     "terms": [
       "T1"
@@ -13856,6 +14336,23 @@
     ]
   },
   {
+    "code": "EDST5190",
+    "title": "Minor Thesis",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T2"
+    ]
+  },
+  {
+    "code": "EDST5291",
+    "title": "Thesis Writing and Presentation",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "EDST5303",
     "title": "Learning, Problem Solving, and the Development of Expertise",
     "uoc": 6,
@@ -13915,11 +14412,18 @@
     ]
   },
   {
+    "code": "EDST5429",
+    "title": "Theoretical Frameworks in Education",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "EDST5433",
     "title": "Organisation Theory in Education",
     "uoc": 6,
     "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -14152,7 +14656,6 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
       "T3"
     ]
   },
@@ -14465,8 +14968,7 @@
     "title": "Professional Experience 1",
     "uoc": 6,
     "terms": [
-      "T2A",
-      "T3B"
+      "T2A"
     ]
   },
   {
@@ -15086,8 +15588,7 @@
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -15111,6 +15612,14 @@
     ]
   },
   {
+    "code": "ELEC9120",
+    "title": "Masters Project A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "ELEC9123",
     "title": "Design Proficiency",
     "uoc": 6,
@@ -15124,8 +15633,7 @@
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -15205,20 +15713,11 @@
     ]
   },
   {
-    "code": "ELEC9716",
-    "title": "Electrical Safety",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "ELEC9719",
     "title": "Real-Time Digital Simulations",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T1"
     ]
   },
   {
@@ -15231,7 +15730,7 @@
   },
   {
     "code": "ELEC9725",
-    "title": "Satellite Navigation: Systems, Signals & Receivers",
+    "title": "Satellite Navigation: Systems, Signals and Receivers",
     "uoc": 6,
     "terms": [
       "T1"
@@ -15262,19 +15761,19 @@
     ]
   },
   {
-    "code": "ELEC9762",
-    "title": "Space Mission Development",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "ELEC9764",
     "title": "The Ground Segment and Space Operations",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "ELEC9765",
+    "title": "Space Law and Radio Regulations",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -15312,9 +15811,7 @@
     "title": "Special Topics in Electrical Engineering 1",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -15322,9 +15819,7 @@
     "title": "Special Topics in Electrical Engineering 2",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -15362,9 +15857,7 @@
     "title": "Undergraduate Special Projects",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -15437,6 +15930,7 @@
     "title": "Engineering Vertically Integrated Project",
     "uoc": 2,
     "terms": [
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -15462,7 +15956,9 @@
     "code": "ENGG4103",
     "title": "International Humanitarian Response",
     "uoc": 6,
-    "terms": []
+    "terms": [
+      "T2"
+    ]
   },
   {
     "code": "ENGG4111",
@@ -15522,7 +16018,7 @@
   },
   {
     "code": "ENGG4998",
-    "title": "Engineering Industrial Training",
+    "title": "Engineering Professional Practice",
     "uoc": 12,
     "terms": [
       "T1",
@@ -15532,7 +16028,7 @@
   },
   {
     "code": "ENGG4999",
-    "title": "Industrial Training",
+    "title": "Engineering Professional Practice",
     "uoc": 0,
     "terms": [
       "T1",
@@ -15561,7 +16057,6 @@
     "title": "Nuclear Fuel Cycle",
     "uoc": 6,
     "terms": [
-      "T1",
       "T2"
     ]
   },
@@ -15570,7 +16065,6 @@
     "title": "Nuclear Safety, Security and Safeguards",
     "uoc": 6,
     "terms": [
-      "T2C",
       "T3"
     ]
   },
@@ -15658,16 +16152,6 @@
     "uoc": 18,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "EXCH7055",
-    "title": "AGSM Exchange Program FT",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T2A",
-      "T3"
     ]
   },
   {
@@ -15768,7 +16252,7 @@
   },
   {
     "code": "EXPT3175",
-    "title": "Neurological Clinical Practice",
+    "title": "Neurological Clinical Practice 1",
     "uoc": 6,
     "terms": [
       "T2"
@@ -15776,7 +16260,7 @@
   },
   {
     "code": "EXPT3178",
-    "title": "Cardiorespiratory Clinical Practice",
+    "title": "Cardiorespiratory Clinical Practice 1",
     "uoc": 6,
     "terms": [
       "T2"
@@ -15832,7 +16316,7 @@
   },
   {
     "code": "EXPT4150",
-    "title": "Advanced Neurological Clinical Practice",
+    "title": "Neurological Clinical Practice 2",
     "uoc": 6,
     "terms": [
       "T1"
@@ -15856,7 +16340,7 @@
   },
   {
     "code": "EXPT4156",
-    "title": "Advanced Cardiorespiratory Clinical Practice",
+    "title": "Cardiorespiratory Clinical Practice 2",
     "uoc": 6,
     "terms": [
       "T1"
@@ -15864,7 +16348,7 @@
   },
   {
     "code": "EXPT4157",
-    "title": "Specialist Physiotherapy Practice 2",
+    "title": "Musculoskeletal Clinical Practice 4",
     "uoc": 6,
     "terms": [
       "T2"
@@ -15872,7 +16356,7 @@
   },
   {
     "code": "EXPT4158",
-    "title": "Advanced Musculoskeletal Clinical Practice",
+    "title": "Musculoskeletal Clinical Practice 3",
     "uoc": 6,
     "terms": [
       "T1"
@@ -15883,6 +16367,8 @@
     "title": "Exercise Physiology Placement",
     "uoc": 9,
     "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -15891,12 +16377,14 @@
     "title": "Placement for Exercise Physiology",
     "uoc": 6,
     "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
   {
     "code": "EXPT4177",
-    "title": "Specialist Physiotherapy Practice 1",
+    "title": "Clinical Practice Across Diverse Populations",
     "uoc": 6,
     "terms": [
       "T2"
@@ -15907,6 +16395,17 @@
     "title": "Physiotherapy Placement 1",
     "uoc": 6,
     "terms": [
+      "T1",
+      "T3"
+    ]
+  },
+  {
+    "code": "EXPT5179",
+    "title": "Physiotherapy Placement 2",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -15918,12 +16417,6 @@
       "T1",
       "T3"
     ]
-  },
-  {
-    "code": "FADA3900",
-    "title": "Research Integrated Learning",
-    "uoc": 6,
-    "terms": []
   },
   {
     "code": "FADA6700",
@@ -16118,6 +16611,7 @@
     "title": "Financial Market Data Design and Analysis",
     "uoc": 6,
     "terms": [
+      "T1",
       "T2"
     ]
   },
@@ -16171,6 +16665,7 @@
     "title": "AI in Finance",
     "uoc": 6,
     "terms": [
+      "T1",
       "T3"
     ]
   },
@@ -16180,46 +16675,6 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T3"
-    ]
-  },
-  {
-    "code": "FINS4776",
-    "title": "Asset Pricing Theory",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "FINS4777",
-    "title": "Empirical Corporate Finance",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "FINS4796",
-    "title": "Thesis (Finance) A",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "FINS4797",
-    "title": "Thesis (Finance) B",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "FINS4799",
-    "title": "Thesis (Finance) C",
-    "uoc": 12,
-    "terms": [
       "T3"
     ]
   },
@@ -16376,6 +16831,7 @@
     "title": "Financial Market Data Literacy",
     "uoc": 6,
     "terms": [
+      "T1",
       "T2"
     ]
   },
@@ -16412,7 +16868,7 @@
     "title": "From Startup to Wall Street: Financing Innovation and Strategic Exits",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -16425,36 +16881,27 @@
     ]
   },
   {
-    "code": "FINS5566",
-    "title": "Trading in Financial Securities",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "FINS5568",
     "title": "Capstone - Portfolio Management Process",
     "uoc": 6,
     "terms": [
-      "T1",
       "T3"
     ]
   },
   {
-    "code": "FINS5576",
-    "title": "Asset Pricing Theory",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "FINS5577",
-    "title": "Empirical Corporate Finance",
+    "code": "FINS5574",
+    "title": "Empirical Asset Pricing",
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "FINS5581",
+    "title": "Empirical Corporate Governance",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -16462,7 +16909,7 @@
     "title": "Finance Research in Practice",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -16544,6 +16991,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "FOOD4104",
+    "title": "Food and Health Security",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -16668,6 +17123,14 @@
     ]
   },
   {
+    "code": "FOOD9104",
+    "title": "Advanced Food and Health Security",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "GENC3004",
     "title": "Personal Finance",
     "uoc": 6,
@@ -16679,11 +17142,18 @@
     ]
   },
   {
+    "code": "GENE1001",
+    "title": "Imaging Planetary-Mass Objects",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "GENE1500",
     "title": "Creative Entrepreneurship",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -16699,7 +17169,7 @@
   },
   {
     "code": "GENL0251",
-    "title": "Managers, Media, Players and Spectators",
+    "title": "Sport and Law in the Western World",
     "uoc": 6,
     "terms": [
       "T2"
@@ -16708,23 +17178,6 @@
   {
     "code": "GENL0252",
     "title": "International Relations and Sport",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "GENL1021",
-    "title": "World Religions",
-    "uoc": 6,
-    "terms": [
-      "U1",
-      "T2C"
-    ]
-  },
-  {
-    "code": "GENL1022",
-    "title": "Women and Religion",
     "uoc": 6,
     "terms": [
       "T3"
@@ -17258,7 +17711,17 @@
     "code": "GSOE9403",
     "title": "Entrepreneurship for Engineering Researchers",
     "uoc": 0,
-    "terms": []
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "GSOE9404",
+    "title": "Business Management for Engineering Researchers",
+    "uoc": 0,
+    "terms": [
+      "T3"
+    ]
   },
   {
     "code": "GSOE9410",
@@ -17296,14 +17759,6 @@
     ]
   },
   {
-    "code": "GSOE9740",
-    "title": "Industrial Ecology and Sustainable Engineering",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "GSOE9758",
     "title": "Network Systems Architecture",
     "uoc": 6,
@@ -17325,7 +17780,6 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
       "T3"
     ]
   },
@@ -17334,8 +17788,7 @@
     "title": "Economic Decision Analysis in Engineering",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -17482,46 +17935,11 @@
     ]
   },
   {
-    "code": "HESC3581",
-    "title": "Exercise Prescription in Diverse Populations",
-    "uoc": 6,
-    "terms": [
-      "T2",
-      "T3"
-    ]
-  },
-  {
-    "code": "HESC4501",
-    "title": "Exercise Physiology Research Seminars",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "HESC4502",
-    "title": "Workplace Assessment and Rehabilitation",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "HESC4551",
-    "title": "Research Project",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "HESC4611",
     "title": "Clinical Practicum A",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -17529,9 +17947,7 @@
     "title": "Clinical Practicum B",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -17544,7 +17960,7 @@
   },
   {
     "code": "HLTH2000",
-    "title": "Driving Behaviour Change 1",
+    "title": "Driving Behaviour Change",
     "uoc": 6,
     "terms": [
       "T2"
@@ -17560,7 +17976,7 @@
   },
   {
     "code": "HLTH3000",
-    "title": "Driving Behaviour Change 2",
+    "title": "Fundamentals of Mental Health for Health Professionals",
     "uoc": 6,
     "terms": [
       "T1"
@@ -17583,16 +17999,6 @@
     ]
   },
   {
-    "code": "HLTH4008",
-    "title": "School of Health Sciences Honours (Part Time)",
-    "uoc": 8,
-    "terms": [
-      "T1",
-      "T2",
-      "T3"
-    ]
-  },
-  {
     "code": "HLTH4016",
     "title": "School of Health Sciences Honours (Full Time)",
     "uoc": 16,
@@ -17611,10 +18017,38 @@
     ]
   },
   {
+    "code": "HLTH5001",
+    "title": "Advanced Research Training",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "HLTH5002",
+    "title": "Health Research Project",
+    "uoc": 6,
+    "terms": [
+      "T2",
+      "T3"
+    ]
+  },
+  {
     "code": "HLTH5003",
     "title": "Health Research Project",
     "uoc": 9,
     "terms": [
+      "T1",
+      "T3"
+    ]
+  },
+  {
+    "code": "HLTH5004",
+    "title": "Health Research Project",
+    "uoc": 8,
+    "terms": [
+      "T1",
+      "T2",
       "T3"
     ]
   },
@@ -17706,6 +18140,7 @@
     "title": "Taste of Research Project: Arts and Social Sciences",
     "uoc": 12,
     "terms": [
+      "T1",
       "T2",
       "T3"
     ]
@@ -17906,6 +18341,14 @@
     ]
   },
   {
+    "code": "IEST5008",
+    "title": "Large-scale Conservation in Practice",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "IEST5021",
     "title": "Corporations, Capitalism, and Transforming Environments",
     "uoc": 6,
@@ -17926,7 +18369,6 @@
     "title": "Restorative Ecologies: Permaculture Principles & Practice",
     "uoc": 6,
     "terms": [
-      "U1",
       "T2"
     ]
   },
@@ -17967,7 +18409,7 @@
     "title": "Demystifying Environmental Law: From Regulation to Rights of Nature",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -18071,8 +18513,7 @@
     "uoc": 12,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -18095,7 +18536,7 @@
   },
   {
     "code": "INFS2608",
-    "title": "Database Management and Big Data Infrastructures",
+    "title": "Database Management & Big Data Infrastructures",
     "uoc": 6,
     "terms": [
       "T2"
@@ -18149,8 +18590,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -18158,7 +18598,7 @@
     "title": "Practising Ethical AI and Responsible Digital Innovation",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -18167,8 +18607,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -18190,7 +18629,7 @@
   },
   {
     "code": "INFS3605",
-    "title": "Information Systems Innovation and Transformation",
+    "title": "Information Systems Innovation & Transformation",
     "uoc": 6,
     "terms": [
       "T2",
@@ -18371,7 +18810,8 @@
     "title": "Business Analysis and Agile Product Management",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T3"
     ]
   },
   {
@@ -18416,6 +18856,7 @@
     "title": "AI in Action",
     "uoc": 6,
     "terms": [
+      "T2",
       "T3"
     ]
   },
@@ -18468,7 +18909,7 @@
     "title": "Fundamentals of Information Systems and Technology Project Management",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -18476,7 +18917,7 @@
     "title": "Supply Chains and Logistics Design",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -18492,6 +18933,7 @@
     "title": "Responsible Information Technology Management: AI and Beyond",
     "uoc": 6,
     "terms": [
+      "T2",
       "T3"
     ]
   },
@@ -18525,6 +18967,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "INFS5959",
+    "title": "Cybersecurity Analytics",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -18760,6 +19210,14 @@
     ]
   },
   {
+    "code": "JURD7023",
+    "title": "Commercial Contracts: Problems of Performance, Breach and Termination",
+    "uoc": 6,
+    "terms": [
+      "T2A"
+    ]
+  },
+  {
     "code": "JURD7113",
     "title": "Foundations Enrichment 1",
     "uoc": 3,
@@ -18817,8 +19275,7 @@
     "title": "Principles of Private Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -18863,6 +19320,14 @@
     "uoc": 6,
     "terms": [
       "T1",
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7193",
+    "title": "State Crime, the Law and Civil Society",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -18955,6 +19420,7 @@
     "uoc": 6,
     "terms": [
       "T1",
+      "T2",
       "T3"
     ]
   },
@@ -18969,7 +19435,7 @@
   },
   {
     "code": "JURD7294",
-    "title": "The Inhouse Counsel - Law, Skills and Practice",
+    "title": "The Inhouse Counsel – Law, Skills and Practice",
     "uoc": 6,
     "terms": [
       "T1A"
@@ -19019,14 +19485,6 @@
     ]
   },
   {
-    "code": "JURD7316",
-    "title": "Expert Evidence",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "JURD7318",
     "title": "Commercial Law",
     "uoc": 6,
@@ -19063,8 +19521,7 @@
     "title": "Employment Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -19080,20 +19537,21 @@
     "title": "Law of Banking",
     "uoc": 6,
     "terms": [
+      "T1",
       "T3"
+    ]
+  },
+  {
+    "code": "JURD7335",
+    "title": "Economic Analysis of Law",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
     "code": "JURD7337",
     "title": "Australian Consumer Law",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "JURD7339",
-    "title": "Workplace Law",
     "uoc": 6,
     "terms": [
       "T3"
@@ -19108,14 +19566,6 @@
     ]
   },
   {
-    "code": "JURD7350",
-    "title": "Globalisation and Intellectual Property Law",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "JURD7361",
     "title": "Environmental Law",
     "uoc": 6,
@@ -19125,40 +19575,24 @@
     ]
   },
   {
-    "code": "JURD7366",
-    "title": "Environmental Markets",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "JURD7367",
-    "title": "International Law, Human Rights and Cultural Heritage",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7369",
-    "title": "Natural Resources Law",
-    "uoc": 6,
-    "terms": [
-      "T2B"
-    ]
-  },
-  {
     "code": "JURD7370",
     "title": "The Essential Advocate: An Introduction to Advocacy",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
     "code": "JURD7372",
     "title": "Australian Immigration Law and Practice",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7379",
+    "title": "Restitution",
     "uoc": 6,
     "terms": [
       "T3"
@@ -19193,7 +19627,6 @@
     "title": "Australian Journal of Human Rights",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -19204,8 +19637,7 @@
     "title": "Forced Migration and Human Rights in International Law",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -19217,11 +19649,11 @@
     ]
   },
   {
-    "code": "JURD7399",
-    "title": "Funds Management, Superannuation and Insurance",
+    "code": "JURD7405",
+    "title": "Penology",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -19229,7 +19661,7 @@
     "title": "Indigenous People and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1A"
     ]
   },
   {
@@ -19253,8 +19685,24 @@
     "title": "Insolvency Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7419",
+    "title": "Competition Law and Policy",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7421",
+    "title": "Media Law: General Principles",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -19262,7 +19710,8 @@
     "title": "Indigenous Women and the Law",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -19307,7 +19756,7 @@
     "title": "Animal Law",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -19324,14 +19773,6 @@
     "title": "Intellectual Property 2: Trade Marks and Patents",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "JURD7449",
-    "title": "Theories of Law and Biology",
-    "uoc": 6,
-    "terms": [
       "T3"
     ]
   },
@@ -19344,37 +19785,11 @@
     ]
   },
   {
-    "code": "JURD7455",
-    "title": "Responses to Corporate Wrongdoing",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7466",
-    "title": "Climate Law",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T2B"
-    ]
-  },
-  {
     "code": "JURD7467",
     "title": "International Criminal Law",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7468",
-    "title": "The Australian Legal System in Comparative Perspective",
-    "uoc": 6,
-    "terms": [
-      "U1",
-      "T2C"
+      "T2"
     ]
   },
   {
@@ -19386,6 +19801,14 @@
     ]
   },
   {
+    "code": "JURD7475",
+    "title": "Gender, Race and Justice",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "JURD7476",
     "title": "Sir Anthony Mason Research Project in Constitutional Law",
     "uoc": 6,
@@ -19394,21 +19817,11 @@
     ]
   },
   {
-    "code": "JURD7478",
-    "title": "Mediation in Practice",
-    "uoc": 6,
-    "terms": [
-      "T3A",
-      "T3B"
-    ]
-  },
-  {
     "code": "JURD7479",
     "title": "International Investment Law",
     "uoc": 6,
     "terms": [
-      "T2A",
-      "T3A"
+      "T2A"
     ]
   },
   {
@@ -19416,7 +19829,7 @@
     "title": "Principled (Interest Based) Negotiation",
     "uoc": 6,
     "terms": [
-      "T2B"
+      "T2A"
     ]
   },
   {
@@ -19441,7 +19854,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T3"
     ]
   },
   {
@@ -19459,15 +19872,7 @@
     "title": "International Law and the Use of Force",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7489",
-    "title": "Class Actions and Mega-Litigation",
-    "uoc": 6,
-    "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -19484,7 +19889,7 @@
     "title": "Children and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -19504,11 +19909,28 @@
     ]
   },
   {
+    "code": "JURD7497",
+    "title": "Education and the Law",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "JURD7498",
+    "title": "Legal Project Management: Business Strategy, Practice Systems, Innovation & Change",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "JURD7499",
     "title": "Licensing Law",
     "uoc": 6,
     "terms": [
       "T1",
+      "T2",
       "T3"
     ]
   },
@@ -19517,7 +19939,7 @@
     "title": "Law, Gender and Sexuality",
     "uoc": 6,
     "terms": [
-      "T2B"
+      "T1A"
     ]
   },
   {
@@ -19525,15 +19947,7 @@
     "title": "Juvenile Justice",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7507",
-    "title": "Current Issues in International Human Rights Law",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -19565,22 +19979,7 @@
     "title": "Competition Law",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "JURD7526",
-    "title": "Banking and Finance Law",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "JURD7527",
-    "title": "Drug Law and Policy",
-    "uoc": 6,
-    "terms": [
+      "T2",
       "T3"
     ]
   },
@@ -19601,10 +20000,12 @@
     ]
   },
   {
-    "code": "JURD7545",
-    "title": "Mining and Resources Law",
+    "code": "JURD7539",
+    "title": "Law and Society in Asia",
     "uoc": 6,
-    "terms": []
+    "terms": [
+      "T1A"
+    ]
   },
   {
     "code": "JURD7546",
@@ -19619,7 +20020,7 @@
     "title": "Artificial Intelligence: Law and Governance",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -19627,15 +20028,7 @@
     "title": "Data Privacy Law",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7551",
-    "title": "European Union Law",
-    "uoc": 6,
-    "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -19646,6 +20039,14 @@
       "U1",
       "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7560",
+    "title": "Royal Commissions",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -19680,6 +20081,14 @@
     ]
   },
   {
+    "code": "JURD7579",
+    "title": "Technological Innovation and International Law",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "JURD7580",
     "title": "Renewable Energy Law and Policy",
     "uoc": 6,
@@ -19692,24 +20101,15 @@
     "title": "Advanced Statutory Interpretation",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
-    "code": "JURD7582",
-    "title": "International Human Rights Law and Advocacy",
+    "code": "JURD7585",
+    "title": "International Organisations",
     "uoc": 6,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "JURD7583",
-    "title": "International Commercial Arbitration",
-    "uoc": 6,
-    "terms": [
-      "T2",
-      "T3"
     ]
   },
   {
@@ -19729,19 +20129,11 @@
     ]
   },
   {
-    "code": "JURD7592",
-    "title": "The High Court of Australia",
-    "uoc": 6,
-    "terms": [
-      "T1A"
-    ]
-  },
-  {
     "code": "JURD7598",
     "title": "Sentencing and Criminal Justice",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -19749,7 +20141,7 @@
     "title": "Older People and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -19776,8 +20168,7 @@
     "title": "International Environmental Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T1"
     ]
   },
   {
@@ -19786,22 +20177,6 @@
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "JURD7625",
-    "title": "Dispute Resolution in China",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "JURD7627",
-    "title": "Law Schools Global League Summer School",
-    "uoc": 12,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -19818,6 +20193,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "JURD7654",
+    "title": "International Space Law and Geopolitics",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -19843,7 +20226,6 @@
     "title": "Law, Urban Sustainability and the New Economy",
     "uoc": 6,
     "terms": [
-      "T1",
       "T3"
     ]
   },
@@ -19856,19 +20238,11 @@
     ]
   },
   {
-    "code": "JURD7689",
-    "title": "World Trade Law: Contemporary Issues and Concerns",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "JURD7691",
     "title": "International Law of Equality and Discrimination",
     "uoc": 6,
     "terms": [
-      "T1A"
+      "T1"
     ]
   },
   {
@@ -19884,7 +20258,7 @@
     "title": "Remedies",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -19893,6 +20267,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "JURD7716",
+    "title": "Food Law",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -19920,11 +20302,18 @@
     ]
   },
   {
+    "code": "JURD7756",
+    "title": "Transforming Environmental Law: Exploring Legal Rights of Nature",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "JURD7765",
     "title": "Introduction to Chinese Regulation of International Business",
     "uoc": 6,
     "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -19944,7 +20333,7 @@
     "title": "International Human Rights",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -19960,7 +20349,23 @@
     "title": "US Legal Systems (California)",
     "uoc": 6,
     "terms": [
-      "U1"
+      "T2B"
+    ]
+  },
+  {
+    "code": "JURD7795",
+    "title": "Intellectual Property & Tech Commercialisation: Strategic Management of the Lifecycle of Innovation",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "JURD7812",
+    "title": "Native Title Law, Policy and Practice",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -19968,8 +20373,8 @@
     "title": "Police Powers Clinic",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -19983,12 +20388,35 @@
     ]
   },
   {
+    "code": "JURD7827",
+    "title": "Nuclear Energy and Technologies Law",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "JURD7838",
     "title": "Climate Diplomacy",
     "uoc": 6,
     "terms": [
-      "T2B",
-      "T3A"
+      "T3"
+    ]
+  },
+  {
+    "code": "JURD7841",
+    "title": "Pacific Islands Laws (USP)",
+    "uoc": 6,
+    "terms": [
+      "T1C"
+    ]
+  },
+  {
+    "code": "JURD7851",
+    "title": "Special Topics in Commercial Law",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -19996,7 +20424,7 @@
     "title": "Special Topics in Global Law",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -20004,15 +20432,7 @@
     "title": "International Criminal Law",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "JURD7892",
-    "title": "Law, Rights and Development",
-    "uoc": 6,
-    "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -20200,30 +20620,6 @@
     ]
   },
   {
-    "code": "LAND7101",
-    "title": "Master Landscape Studio 1: Site Planning - Landscape Performance and Site Design",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "LAND7102",
-    "title": "Master Landscape Studio 2: Design for Landscape Performance",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "LAND7121",
-    "title": "People Place Design",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "LAND7151",
     "title": "Planting Design at the Landscape Scale",
     "uoc": 6,
@@ -20237,14 +20633,6 @@
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "LAND7153",
-    "title": "Landscape Analysis",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -20336,6 +20724,98 @@
     ]
   },
   {
+    "code": "LAWJ2021",
+    "title": "Introduction to the Australian Legal System",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWJ3033",
+    "title": "Big Tech, AI and the Law",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWJ3062",
+    "title": "Understanding Human Rights",
+    "uoc": 6,
+    "terms": [
+      "T1C",
+      "T2C"
+    ]
+  },
+  {
+    "code": "LAWJ3250",
+    "title": "Sport, Law and Society in Australia",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "LAWJ3251",
+    "title": "Sport and Law in the Western World",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWJ3252",
+    "title": "International Relations and Sport",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "LAWJ3323",
+    "title": "Owning Creativity: Understanding Intellectual Property Law",
+    "uoc": 6,
+    "terms": [
+      "U1"
+    ]
+  },
+  {
+    "code": "LAWJ3368",
+    "title": "The Australian Legal System in Comparative Perspective",
+    "uoc": 6,
+    "terms": [
+      "U1",
+      "T2C"
+    ]
+  },
+  {
+    "code": "LAWJ8368",
+    "title": "The Australian Legal System in Comparative Perspective",
+    "uoc": 6,
+    "terms": [
+      "U1",
+      "T2C"
+    ]
+  },
+  {
+    "code": "LAWJ8398",
+    "title": "Introduction to Law and Policy for Cyber Security",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWJ8810",
+    "title": "Law for Forensic Psychologists: The Criminal Justice System",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "LAWS0001",
     "title": "Research Thesis Law Full-Time",
     "uoc": 12,
@@ -20359,7 +20839,7 @@
   },
   {
     "code": "LAWS0007",
-    "title": "Introduction to Higher Degree Research in Law and Criminology",
+    "title": "Foundations of Higher Degree Research in Law and Criminology",
     "uoc": 0,
     "terms": [
       "T1",
@@ -20373,6 +20853,14 @@
     "terms": [
       "T1",
       "T3"
+    ]
+  },
+  {
+    "code": "LAWS0012",
+    "title": "Authoring and Communicating Your Thesis",
+    "uoc": 0,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -20450,8 +20938,7 @@
     "title": "Principles of Private Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -20559,6 +21046,7 @@
     "uoc": 6,
     "terms": [
       "T1",
+      "T2",
       "T3"
     ]
   },
@@ -20586,8 +21074,8 @@
     "title": "Insolvency Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -20611,7 +21099,8 @@
     "title": "Competition Law",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -20635,16 +21124,7 @@
     "title": "Employment Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
-    ]
-  },
-  {
-    "code": "LAWS3040",
-    "title": "Regulation for Cyber Security",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -20683,7 +21163,23 @@
     "title": "International Criminal Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWS3079",
+    "title": "Restitution",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "LAWS3080",
+    "title": "Insurance in Australia",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -20692,7 +21188,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T3"
     ]
   },
   {
@@ -20710,12 +21206,20 @@
     "title": "US Legal Systems (California)",
     "uoc": 6,
     "terms": [
-      "U1"
+      "T2B"
     ]
   },
   {
     "code": "LAWS3102",
     "title": "Advanced Criminal Law",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWS3105",
+    "title": "Penology",
     "uoc": 6,
     "terms": [
       "T2"
@@ -20742,6 +21246,7 @@
     "title": "Law of Banking",
     "uoc": 6,
     "terms": [
+      "T1",
       "T3"
     ]
   },
@@ -20762,16 +21267,16 @@
     ]
   },
   {
-    "code": "LAWS3144",
-    "title": "Animal Law",
+    "code": "LAWS3139",
+    "title": "Law and Society in Asia",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1A"
     ]
   },
   {
-    "code": "LAWS3149",
-    "title": "Theories of Law and Biology",
+    "code": "LAWS3144",
+    "title": "Animal Law",
     "uoc": 6,
     "terms": [
       "T3"
@@ -20786,19 +21291,11 @@
     ]
   },
   {
-    "code": "LAWS3155",
-    "title": "Responses to Corporate Wrongdoing",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "LAWS3170",
     "title": "The Essential Advocate: An Introduction to Advocacy",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -20810,19 +21307,10 @@
     ]
   },
   {
-    "code": "LAWS3182",
-    "title": "International Human Rights Law and Advocacy",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "LAWS3183",
     "title": "Australian Journal of Human Rights",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -20833,8 +21321,7 @@
     "title": "Forced Migration and Human Rights in International Law",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -20850,7 +21337,7 @@
     "title": "Sentencing and Criminal Justice",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -20858,7 +21345,7 @@
     "title": "Older People and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -20866,7 +21353,23 @@
     "title": "Indigenous People and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1A"
+    ]
+  },
+  {
+    "code": "LAWS3216",
+    "title": "Food Law",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "LAWS3221",
+    "title": "Media Law: General Principles",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -20874,7 +21377,7 @@
     "title": "Intellectual Property 2: Trade Marks and Patents",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -20882,7 +21385,7 @@
     "title": "Data Privacy Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -20914,7 +21417,7 @@
     "title": "Advanced Statutory Interpretation",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -20926,11 +21429,12 @@
     ]
   },
   {
-    "code": "LAWS3292",
-    "title": "The High Court of Australia",
+    "code": "LAWS3298",
+    "title": "Legal Operations and Technology",
     "uoc": 6,
     "terms": [
-      "T1A"
+      "T1",
+      "T3"
     ]
   },
   {
@@ -20938,7 +21442,7 @@
     "title": "Remedies",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -20973,15 +21477,7 @@
     "title": "Alternative Dispute Resolution in Practice",
     "uoc": 6,
     "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "LAWS3316",
-    "title": "Expert Evidence",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T3A"
     ]
   },
   {
@@ -20989,25 +21485,16 @@
     "title": "Police Powers Clinic",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
-    "code": "LAWS3321",
-    "title": "Introduction to the Australian Legal System",
+    "code": "LAWS3335",
+    "title": "Economic Analysis of Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS3327",
-    "title": "Law Schools Global League Summer School",
-    "uoc": 12,
-    "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -21019,54 +21506,12 @@
     ]
   },
   {
-    "code": "LAWS3350",
-    "title": "Sport, Law and Society in Australia",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "LAWS3351",
-    "title": "Managers, Media, Players and Spectators",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS3352",
-    "title": "International Relations and Sport",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "LAWS3361",
     "title": "Environmental Law",
     "uoc": 6,
     "terms": [
       "T1",
       "T3"
-    ]
-  },
-  {
-    "code": "LAWS3362",
-    "title": "Understanding Human Rights",
-    "uoc": 6,
-    "terms": [
-      "T1C",
-      "T2C"
-    ]
-  },
-  {
-    "code": "LAWS3368",
-    "title": "The Australian Legal System in Comparative Perspective",
-    "uoc": 6,
-    "terms": [
-      "U1",
-      "T2C"
     ]
   },
   {
@@ -21099,7 +21544,7 @@
     "title": "Children and the Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -21153,14 +21598,6 @@
     ]
   },
   {
-    "code": "LAWS3427",
-    "title": "Drug Law and Policy",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "LAWS3434",
     "title": "Research Thesis: Extended",
     "uoc": 6,
@@ -21198,11 +21635,20 @@
     ]
   },
   {
+    "code": "LAWS3497",
+    "title": "Education and the Law",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "LAWS3499",
     "title": "Licensing Law",
     "uoc": 6,
     "terms": [
       "T1",
+      "T2",
       "T3"
     ]
   },
@@ -21211,7 +21657,7 @@
     "title": "Law, Gender and Sexuality",
     "uoc": 6,
     "terms": [
-      "T2B"
+      "T1A"
     ]
   },
   {
@@ -21226,11 +21672,11 @@
     ]
   },
   {
-    "code": "LAWS3523",
-    "title": "Owning Creativity: Understanding Intellectual Property Law",
+    "code": "LAWS3512",
+    "title": "Native Title Law, Policy and Practice",
     "uoc": 6,
     "terms": [
-      "U1"
+      "T3"
     ]
   },
   {
@@ -21238,15 +21684,8 @@
     "title": "Indigenous Women and the Law",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS3533",
-    "title": "Big Tech, AI and the Law",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -21255,6 +21694,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "LAWS3541",
+    "title": "Pacific Islands Laws (USP)",
+    "uoc": 6,
+    "terms": [
+      "T1C"
     ]
   },
   {
@@ -21269,11 +21716,19 @@
     ]
   },
   {
-    "code": "LAWS3589",
-    "title": "Class Actions and Mega-Litigation",
+    "code": "LAWS3560",
+    "title": "Royal Commissions",
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "LAWS3579",
+    "title": "Technological Innovation and International Law",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -21282,6 +21737,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "LAWS3654",
+    "title": "International Space Law and Geopolitics",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -21342,16 +21805,6 @@
     "title": "Climate Diplomacy",
     "uoc": 6,
     "terms": [
-      "T2B",
-      "T3A"
-    ]
-  },
-  {
-    "code": "LAWS3850",
-    "title": "Special Topics in Private Law",
-    "uoc": 6,
-    "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -21360,8 +21813,7 @@
     "title": "Special Topics in Commercial Law",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -21369,15 +21821,7 @@
     "title": "Special Topics in Global Law",
     "uoc": 6,
     "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "LAWS3854",
-    "title": "Special Topics in Sociolegal Studies",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -21403,7 +21847,7 @@
     "title": "Law, Gender and Sexuality",
     "uoc": 6,
     "terms": [
-      "T2B"
+      "T1A"
     ]
   },
   {
@@ -21427,15 +21871,15 @@
     "title": "Intellectual Property Law",
     "uoc": 6,
     "terms": [
-      "T1A"
+      "T3"
     ]
   },
   {
-    "code": "LAWS8026",
-    "title": "Banking and Finance Law",
+    "code": "LAWS8023",
+    "title": "Commercial Contracts: Problems of Performance, Breach and Termination",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2A"
     ]
   },
   {
@@ -21463,14 +21907,6 @@
     ]
   },
   {
-    "code": "LAWS8050",
-    "title": "Globalisation and Intellectual Property Law",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "LAWS8052",
     "title": "Human Rights Internship Program",
     "uoc": 6,
@@ -21482,62 +21918,19 @@
     ]
   },
   {
-    "code": "LAWS8054",
-    "title": "Media and Communications Industry Regulation",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS8066",
-    "title": "Climate Law",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T2B"
-    ]
-  },
-  {
-    "code": "LAWS8067",
-    "title": "International Law, Human Rights and Cultural Heritage",
+    "code": "LAWS8068",
+    "title": "Law and Policy for Sustainable Development",
     "uoc": 6,
     "terms": [
       "T1"
     ]
   },
   {
-    "code": "LAWS8068",
-    "title": "Law and Policy for Sustainable Development",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T3"
-    ]
-  },
-  {
-    "code": "LAWS8069",
-    "title": "Natural Resources Law",
-    "uoc": 6,
-    "terms": [
-      "T2B"
-    ]
-  },
-  {
-    "code": "LAWS8076",
-    "title": "Current Issues in Crime Policy and Justice",
+    "code": "LAWS8075",
+    "title": "Gender, Race and Justice",
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "LAWS8078",
-    "title": "Mediation in Practice",
-    "uoc": 6,
-    "terms": [
-      "T3A",
-      "T3B"
     ]
   },
   {
@@ -21545,8 +21938,7 @@
     "title": "International Investment Law",
     "uoc": 6,
     "terms": [
-      "T2A",
-      "T3A"
+      "T2A"
     ]
   },
   {
@@ -21566,6 +21958,14 @@
     ]
   },
   {
+    "code": "LAWS8085",
+    "title": "International Organisations",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "LAWS8086",
     "title": "Law of the Sea",
     "uoc": 6,
@@ -21578,7 +21978,7 @@
     "title": "International Law and the Use of Force",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -21598,27 +21998,11 @@
     ]
   },
   {
-    "code": "LAWS8099",
-    "title": "Funds Management, Superannuation and Insurance",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "LAWS8105",
     "title": "Juvenile Justice",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "LAWS8107",
-    "title": "Current Issues in International Human Rights Law",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -21626,7 +22010,8 @@
     "title": "Indigenous Women and the Law",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -21654,23 +22039,6 @@
     ]
   },
   {
-    "code": "LAWS8151",
-    "title": "European Union Law",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "LAWS8168",
-    "title": "The Australian Legal System in Comparative Perspective",
-    "uoc": 6,
-    "terms": [
-      "U1",
-      "T2C"
-    ]
-  },
-  {
     "code": "LAWS8173",
     "title": "UNSW Law Postgraduate Internships",
     "uoc": 6,
@@ -21686,8 +22054,7 @@
     "title": "Foundations of Contract Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -21695,7 +22062,6 @@
     "title": "Principles of International Law",
     "uoc": 6,
     "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -21704,15 +22070,6 @@
     "title": "International Human Rights",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS8183",
-    "title": "International Commercial Arbitration",
-    "uoc": 6,
-    "terms": [
-      "T2",
       "T3"
     ]
   },
@@ -21721,22 +22078,29 @@
     "title": "Law, Urban Sustainability and the New Economy",
     "uoc": 6,
     "terms": [
-      "T1",
       "T3"
     ]
   },
   {
-    "code": "LAWS8192",
-    "title": "Law, Rights and Development",
+    "code": "LAWS8190",
+    "title": "International Refugee Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
-    "code": "LAWS8197",
-    "title": "Law Schools Global League Summer School",
-    "uoc": 12,
+    "code": "LAWS8193",
+    "title": "State Crime, the Law and Civil Society",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "LAWS8198",
+    "title": "Legal Project Management: Business Strategy, Practice Systems, Innovation and Change",
+    "uoc": 6,
     "terms": [
       "T2"
     ]
@@ -21747,6 +22111,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "LAWS8212",
+    "title": "Native Title Law, Policy and Practice",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -21770,6 +22142,14 @@
     ]
   },
   {
+    "code": "LAWS8219",
+    "title": "Competition Law and Policy",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "LAWS8220",
     "title": "International Financial Law",
     "uoc": 6,
@@ -21782,24 +22162,24 @@
     "title": "Company and Business Structures",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
-    ]
-  },
-  {
-    "code": "LAWS8225",
-    "title": "Dispute Resolution in China",
-    "uoc": 6,
-    "terms": [
+      "T2",
       "T3"
     ]
   },
   {
-    "code": "LAWS8239",
-    "title": "Workplace Law",
+    "code": "LAWS8241",
+    "title": "Pacific Islands Laws (USP)",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1C"
+    ]
+  },
+  {
+    "code": "LAWS8256",
+    "title": "Transforming Environmental Law: Exploring Legal Rights of Nature",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -21816,8 +22196,15 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
+    ]
+  },
+  {
+    "code": "LAWS8317",
+    "title": "Skills for Professional Practice",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -21825,8 +22212,7 @@
     "title": "International Environmental Law",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T1"
     ]
   },
   {
@@ -21839,16 +22225,7 @@
   },
   {
     "code": "LAWS8365",
-    "title": "Intro to Chinese Regulation of Int'l Business",
-    "uoc": 6,
-    "terms": [
-      "T2",
-      "T3"
-    ]
-  },
-  {
-    "code": "LAWS8366",
-    "title": "Environmental Markets",
+    "title": "Introduction to Chinese Regulation of International Business",
     "uoc": 6,
     "terms": [
       "T3"
@@ -21859,7 +22236,15 @@
     "title": "International Law of Equality and Discrimination",
     "uoc": 6,
     "terms": [
-      "T1A"
+      "T1"
+    ]
+  },
+  {
+    "code": "LAWS8395",
+    "title": "Intellectual Property & Tech Commercialisation: Strategic Management of the Lifecycle of Innovation",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -21903,7 +22288,15 @@
     "title": "Artificial Intelligence: Law and Governance",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
+    ]
+  },
+  {
+    "code": "LAWS8827",
+    "title": "Nuclear Energy and Technologies Law",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -21927,7 +22320,7 @@
     "title": "Principled (Interest Based) Negotiation",
     "uoc": 6,
     "terms": [
-      "T2B"
+      "T2A"
     ]
   },
   {
@@ -21939,24 +22332,8 @@
     ]
   },
   {
-    "code": "LAWS8989",
-    "title": "World Trade Law: Contemporary Issues and Concerns",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "LAWS8991",
     "title": "International Criminal Law",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "LAWS9800",
-    "title": "Law for Psychologists 1",
     "uoc": 6,
     "terms": [
       "T2"
@@ -21968,14 +22345,6 @@
     "uoc": 6,
     "terms": [
       "T3"
-    ]
-  },
-  {
-    "code": "LAWS9812",
-    "title": "Introduction to Law and Policy for Cyber Security",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
@@ -22047,6 +22416,7 @@
     "title": "Research Methods in Linguistics",
     "uoc": 6,
     "terms": [
+      "T1",
       "T3"
     ]
   },
@@ -22063,7 +22433,8 @@
     "title": "Thesis Writing 1",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T2"
     ]
   },
   {
@@ -22320,7 +22691,7 @@
     "title": "Product Analytics",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -22328,7 +22699,7 @@
     "title": "Pricing Analytics",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -22534,7 +22905,7 @@
     "title": "Marketing Analytics Tools",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -22551,8 +22922,8 @@
     "title": "Customer Analytics",
     "uoc": 6,
     "terms": [
-      "T2",
-      "T3"
+      "T1",
+      "T2"
     ]
   },
   {
@@ -22593,7 +22964,7 @@
     "title": "Artificial Intelligence for Marketing Insights",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -22931,7 +23302,7 @@
     "title": "Data and Algorithms in Trading",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -23008,8 +23379,8 @@
     ]
   },
   {
-    "code": "MATH3191",
-    "title": "Mathematical Optimization for Data Science",
+    "code": "MATH3171",
+    "title": "Linear and Discrete Optimization Modelling",
     "uoc": 6,
     "terms": [
       "T3"
@@ -23021,6 +23392,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "MATH3231",
+    "title": "Prediction and Inverse Modelling",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -23083,8 +23462,8 @@
     ]
   },
   {
-    "code": "MATH3531",
-    "title": "Topology and Differential Geometry",
+    "code": "MATH3511",
+    "title": "Transformations, Groups and Geometry",
     "uoc": 6,
     "terms": [
       "T3"
@@ -23193,6 +23572,14 @@
     ]
   },
   {
+    "code": "MATH3852",
+    "title": "Experimental Design and Causal Inference",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MATH3856",
     "title": "Introduction to Data and Machine Learning",
     "uoc": 6,
@@ -23210,7 +23597,7 @@
   },
   {
     "code": "MATH3881",
-    "title": "Statistical Machine Learning Theory",
+    "title": "Statistical Machine Learning",
     "uoc": 6,
     "terms": [
       "T2"
@@ -23233,11 +23620,11 @@
     ]
   },
   {
-    "code": "MATH3945",
-    "title": "Categorical Data Analysis",
+    "code": "MATH3965",
+    "title": "Discrete Time Financial Modelling",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -23283,21 +23670,19 @@
     ]
   },
   {
-    "code": "MATH5025",
-    "title": "AMSI B",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T2",
-      "T3"
-    ]
-  },
-  {
     "code": "MATH5165",
     "title": "Optimization",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "MATH5171",
+    "title": "Linear and Discrete Optimization Modelling",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -23311,14 +23696,6 @@
   {
     "code": "MATH5185",
     "title": "Special Topics in Applied Mathematics B",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "MATH5191",
-    "title": "Mathematical Optimization for Data Science",
     "uoc": 6,
     "terms": [
       "T3"
@@ -23343,8 +23720,8 @@
     ]
   },
   {
-    "code": "MATH5271",
-    "title": "Environmental Data Science and Statistics",
+    "code": "MATH5231",
+    "title": "Prediction and Inverse Modelling",
     "uoc": 6,
     "terms": [
       "T1"
@@ -23399,8 +23776,8 @@
     ]
   },
   {
-    "code": "MATH5505",
-    "title": "Combinatorics",
+    "code": "MATH5425",
+    "title": "Graph Theory",
     "uoc": 6,
     "terms": [
       "T1"
@@ -23411,28 +23788,28 @@
     "title": "Special Topics in Pure Mathematics A",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "MATH5525",
-    "title": "Special Topics in Pure Mathematics B",
-    "uoc": 6,
-    "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "MATH5535",
-    "title": "Special Topics in Pure Mathematics C",
-    "uoc": 6,
-    "terms": [
-      "T2"
     ]
   },
   {
     "code": "MATH5605",
     "title": "Functional Analysis",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "MATH5645",
+    "title": "Number Theory",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "MATH5665",
+    "title": "Algebraic Topology",
     "uoc": 6,
     "terms": [
       "T2"
@@ -23463,8 +23840,8 @@
     ]
   },
   {
-    "code": "MATH5725",
-    "title": "Galois Theory",
+    "code": "MATH5715",
+    "title": "Harmonic Analysis",
     "uoc": 6,
     "terms": [
       "T3"
@@ -23536,6 +23913,14 @@
     ]
   },
   {
+    "code": "MATH5852",
+    "title": "Experimental Design and Causal Inference",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MATH5855",
     "title": "Multivariate Analysis",
     "uoc": 6,
@@ -23553,16 +23938,8 @@
     ]
   },
   {
-    "code": "MATH5868",
-    "title": "Bootstrap and Other Resampling Methods",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "MATH5881",
-    "title": "Statistical Machine Learning Theory",
+    "title": "Statistical Machine Learning",
     "uoc": 6,
     "terms": [
       "T2"
@@ -23574,6 +23951,14 @@
     "uoc": 6,
     "terms": [
       "T2"
+    ]
+  },
+  {
+    "code": "MATH5895",
+    "title": "Nonparametric Statistics",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -23590,7 +23975,6 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2",
       "T3"
     ]
   },
@@ -23609,14 +23993,6 @@
     "terms": [
       "T1",
       "T2",
-      "T3"
-    ]
-  },
-  {
-    "code": "MATH5945",
-    "title": "Categorical Data Analysis",
-    "uoc": 6,
-    "terms": [
       "T3"
     ]
   },
@@ -23658,6 +24034,7 @@
     "uoc": 12,
     "terms": [
       "U1R",
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -23669,6 +24046,7 @@
     "uoc": 6,
     "terms": [
       "U1R",
+      "U1",
       "T1",
       "T2",
       "T3"
@@ -23759,7 +24137,7 @@
   },
   {
     "code": "MATS3001",
-    "title": "Micromechanisms of Mechanical Behaviour of Metals",
+    "title": "Physical Metallurgy and Alloy Design",
     "uoc": 6,
     "terms": [
       "T1"
@@ -23767,15 +24145,7 @@
   },
   {
     "code": "MATS3002",
-    "title": "Fundamentals of Ceramic Processing",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "MATS3003",
-    "title": "Engineering in Process Metallurgy",
+    "title": "Design, Processing and Applications of Ceramics",
     "uoc": 6,
     "terms": [
       "T1"
@@ -23791,7 +24161,7 @@
   },
   {
     "code": "MATS3005",
-    "title": "Phase Transformations",
+    "title": "Kinetics of Transformations and Microstructural Control",
     "uoc": 6,
     "terms": [
       "T1"
@@ -23799,7 +24169,7 @@
   },
   {
     "code": "MATS3006",
-    "title": "Design and Application of Materials in Science and Engineering 3",
+    "title": "Computational Methods in Materials Design",
     "uoc": 6,
     "terms": [
       "T2"
@@ -23868,22 +24238,6 @@
     ]
   },
   {
-    "code": "MATS4005",
-    "title": "Composites and Functional Materials",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "MATS4006",
-    "title": "Polymer Science and Engineering 2",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "MATS4007",
     "title": "Engineered Surfaces to Resist Corrosion and Wear",
     "uoc": 6,
@@ -23892,11 +24246,84 @@
     ]
   },
   {
+    "code": "MATS4014",
+    "title": "Sustainable Materials Selection and Design",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "MATS4015",
+    "title": "Data Management and Communication for Materials Engineers",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "MATS4016",
+    "title": "Materials Selection for Transportation and Infrastructure",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "MATS4017",
+    "title": "Materials Selection for Renewable Energy Technologies",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "MATS4018",
+    "title": "Materials Selection for Electronic Devices",
+    "uoc": 6,
+    "terms": []
+  },
+  {
+    "code": "MATS4019",
+    "title": "Materials Selection for Biomedical Applications",
+    "uoc": 6,
+    "terms": []
+  },
+  {
+    "code": "MATS4020",
+    "title": "Materials Engineering Honours Thesis A",
+    "uoc": 6,
+    "terms": []
+  },
+  {
+    "code": "MATS4025",
+    "title": "Honours Project A",
+    "uoc": 4,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "MATS4026",
+    "title": "Honours Project B",
+    "uoc": 4,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "MATS4027",
+    "title": "Honours Project C",
+    "uoc": 4,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "MATS4100",
     "title": "Materials Engineering Project",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -23967,7 +24394,7 @@
     "title": "Recycling of Materials",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -24051,14 +24478,6 @@
     ]
   },
   {
-    "code": "MATS6111",
-    "title": "Processes in Materials Engineering",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "MATS6112",
     "title": "Characterisation of Materials",
     "uoc": 6,
@@ -24111,25 +24530,8 @@
     "title": "Executive Leadership Immersion",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
-    ]
-  },
-  {
-    "code": "MBAE7506",
-    "title": "Executive Accelerator Middle Term",
-    "uoc": 2,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "MBAE7507",
-    "title": "Executive Accelerator Final Term",
-    "uoc": 2,
-    "terms": [
-      "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -24137,23 +24539,13 @@
     "title": "Strategic Leadership",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
     "code": "MDCN8000",
     "title": "Medicine Honours",
     "uoc": 6,
-    "terms": [
-      "M1A",
-      "MT2",
-      "M3A"
-    ]
-  },
-  {
-    "code": "MDCN8001",
-    "title": "Medicine Honours",
-    "uoc": 16,
     "terms": [
       "M1A",
       "MT2",
@@ -24175,7 +24567,6 @@
     "title": "Medicine Honours",
     "uoc": 14,
     "terms": [
-      "MS1",
       "M1A",
       "MT2",
       "M3A"
@@ -24450,6 +24841,14 @@
     ]
   },
   {
+    "code": "MDIA2004",
+    "title": "The Art and Craft of Post-Production",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "MDIA2005",
     "title": "Creative Advertising",
     "uoc": 6,
@@ -24595,10 +24994,10 @@
   },
   {
     "code": "MDIA3002",
-    "title": "News Analysis and Production",
+    "title": "Transmedia Storytelling",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -24686,12 +25085,12 @@
     "title": "Influencing with Impact",
     "uoc": 6,
     "terms": [
-      "T1C"
+      "T1"
     ]
   },
   {
     "code": "MDIA3020",
-    "title": "Media Planning and Buying",
+    "title": "Media Strategy and Implementation",
     "uoc": 6,
     "terms": [
       "T3"
@@ -24777,7 +25176,7 @@
   },
   {
     "code": "MDIA5000",
-    "title": "Understanding Contemporary Media",
+    "title": "Data Storytelling",
     "uoc": 6,
     "terms": [
       "T2"
@@ -24788,8 +25187,7 @@
     "title": "Writing for Media",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -24871,8 +25269,7 @@
     "title": "Professional Media Practices: Creating, Publishing and Publicising Digital Journalism",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -25064,7 +25461,7 @@
   },
   {
     "code": "MECH9325",
-    "title": "Fundamentals of Acoustics and Noise",
+    "title": "Fundamentals of Acoustics & Noise",
     "uoc": 6,
     "terms": [
       "T1",
@@ -25152,13 +25549,20 @@
     ]
   },
   {
+    "code": "MERE4901",
+    "title": "Research Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MERE4951",
     "title": "Research Thesis A",
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -25194,7 +25598,7 @@
     "title": "Reservoir Characterisation and Data Science",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -25202,7 +25606,7 @@
     "title": "Resources Project Economics",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -25230,14 +25634,6 @@
     ]
   },
   {
-    "code": "MERE8810",
-    "title": "Data Analytics and Automated Technologies for Minerals and Energy Resources",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "MERE9003",
     "title": "Advanced Formation Evaluation",
     "uoc": 6,
@@ -25254,13 +25650,20 @@
     ]
   },
   {
+    "code": "MERE9401",
+    "title": "Masters Project A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MERE9451",
     "title": "Masters Project A",
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -25308,16 +25711,16 @@
     ]
   },
   {
-    "code": "MFAC1523",
-    "title": "Health Maintenance A",
+    "code": "MFAC1524",
+    "title": "Health Maintenance B",
     "uoc": 12,
     "terms": [
       "M2A"
     ]
   },
   {
-    "code": "MFAC1526",
-    "title": "Ageing and Endings B",
+    "code": "MFAC1525",
+    "title": "Ageing and Endings A",
     "uoc": 12,
     "terms": [
       "M3A"
@@ -25337,14 +25740,6 @@
     "uoc": 3,
     "terms": [
       "M2A"
-    ]
-  },
-  {
-    "code": "MFAC2507",
-    "title": "Clinical Transition",
-    "uoc": 6,
-    "terms": [
-      "T3B"
     ]
   },
   {
@@ -25373,10 +25768,9 @@
     "title": "Phase 2 Portfolio Examination",
     "uoc": 0,
     "terms": [
-      "MS1",
       "M1A",
       "T1",
-      "M3A"
+      "T3B"
     ]
   },
   {
@@ -25502,8 +25896,7 @@
       "M1B",
       "M2A",
       "M3A",
-      "T3A",
-      "T3B"
+      "T3A"
     ]
   },
   {
@@ -25511,7 +25904,6 @@
     "title": "Phase 3 Biomedical Sciences Viva",
     "uoc": 0,
     "terms": [
-      "MS1",
       "M1A",
       "T3B"
     ]
@@ -25521,7 +25913,9 @@
     "title": "Elective",
     "uoc": 8,
     "terms": [
-      "MS1"
+      "MS1",
+      "M2A",
+      "M3A"
     ]
   },
   {
@@ -25529,7 +25923,6 @@
     "title": "Preparation for Internship (PRINT)",
     "uoc": 8,
     "terms": [
-      "MS1",
       "T3B"
     ]
   },
@@ -25538,7 +25931,6 @@
     "title": "Phase 3 Portfolio Examination",
     "uoc": 0,
     "terms": [
-      "MS1",
       "M3A"
     ]
   },
@@ -25555,10 +25947,33 @@
     "title": "Value-Based Health Care in Clinical Practice",
     "uoc": 2,
     "terms": [
-      "MS1",
       "T1",
       "T2",
       "T3"
+    ]
+  },
+  {
+    "code": "MFAC4491",
+    "title": "General Practice 1",
+    "uoc": 4,
+    "terms": [
+      "M1A"
+    ]
+  },
+  {
+    "code": "MFAC4492",
+    "title": "General Practice 2",
+    "uoc": 4,
+    "terms": [
+      "MT2"
+    ]
+  },
+  {
+    "code": "MFAC4493",
+    "title": "General Practice 3",
+    "uoc": 4,
+    "terms": [
+      "M3A"
     ]
   },
   {
@@ -25566,7 +25981,6 @@
     "title": "Independent Learning Project",
     "uoc": 10,
     "terms": [
-      "M1A",
       "MT2",
       "M3A"
     ]
@@ -25576,7 +25990,6 @@
     "title": "Independent Learning Project (ILP)",
     "uoc": 8,
     "terms": [
-      "MS1",
       "M1A",
       "MT2",
       "M3A"
@@ -25588,7 +26001,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -25596,8 +26009,7 @@
     "title": "Financial Risk Management for Financial Institutions",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -25606,7 +26018,7 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T3"
     ]
   },
   {
@@ -25614,7 +26026,8 @@
     "title": "Financial Theory and Policy",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1",
+      "T3"
     ]
   },
   {
@@ -25682,7 +26095,7 @@
     "title": "Comparative Management Systems",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -26287,14 +26700,6 @@
     ]
   },
   {
-    "code": "MINE8130",
-    "title": "Technology Management and Innovation in Mining",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "MINE8140",
     "title": "Mining Geomechanics",
     "uoc": 6,
@@ -26307,8 +26712,7 @@
     "title": "Mining Industry Research Project 1",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2"
+      "T1"
     ]
   },
   {
@@ -26328,6 +26732,14 @@
     ]
   },
   {
+    "code": "MINE8710",
+    "title": "Mine Slope Stability",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MINE8760",
     "title": "Mine Geology and Geophysics for Mining Operations",
     "uoc": 6,
@@ -26338,14 +26750,6 @@
   {
     "code": "MINE8780",
     "title": "Environmental Management for the Mining Industry",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "MINE8820",
-    "title": "Mineral Processing",
     "uoc": 6,
     "terms": [
       "T1"
@@ -26368,27 +26772,11 @@
     ]
   },
   {
-    "code": "MINE8910",
-    "title": "Mine Water and Waste Management",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "MINE8930",
     "title": "Uranium Mining Fundamentals",
     "uoc": 6,
     "terms": [
       "T1"
-    ]
-  },
-  {
-    "code": "MINE8940",
-    "title": "Mine Slope Monitoring Technologies",
-    "uoc": 6,
-    "terms": [
-      "T3"
     ]
   },
   {
@@ -26404,7 +26792,7 @@
     "title": "Ventilation and Mine Services",
     "uoc": 6,
     "terms": [
-      "U1"
+      "T2"
     ]
   },
   {
@@ -26412,8 +26800,7 @@
     "title": "Environmental Contaminants",
     "uoc": 6,
     "terms": [
-      "U1",
-      "T1"
+      "T3"
     ]
   },
   {
@@ -26421,7 +26808,7 @@
     "title": "Heat in Underground Mines",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T2"
     ]
   },
   {
@@ -26429,7 +26816,7 @@
     "title": "Ventilation System Management",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -26437,40 +26824,6 @@
     "title": "Coal Mine Hazards and Control",
     "uoc": 6,
     "terms": [
-      "U1"
-    ]
-  },
-  {
-    "code": "MINE9910",
-    "title": "Mine Ventilation",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "MINE9920",
-    "title": "Spontaneous Combustion and Reactive Ground",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "MINE9921",
-    "title": "Mine Ventilation Legislation",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T3"
-    ]
-  },
-  {
-    "code": "MINE9922",
-    "title": "Mine Ventilation Practices",
-    "uoc": 6,
-    "terms": [
-      "T1",
       "T3"
     ]
   },
@@ -26502,6 +26855,15 @@
     ]
   },
   {
+    "code": "MMAN3000",
+    "title": "Professional Practice and Innovation in Engineering",
+    "uoc": 6,
+    "terms": [
+      "T2",
+      "T3"
+    ]
+  },
+  {
     "code": "MMAN3200",
     "title": "Linear Systems and Control",
     "uoc": 6,
@@ -26515,6 +26877,14 @@
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "MMAN4010",
+    "title": "Thesis A",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -26556,8 +26926,7 @@
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -26581,6 +26950,14 @@
     ]
   },
   {
+    "code": "MMAN9001",
+    "title": "Masters Project A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MMAN9350",
     "title": "Digital and Artificial Intelligence Technologies for Engineering Applications",
     "uoc": 6,
@@ -26594,8 +26971,7 @@
     "uoc": 4,
     "terms": [
       "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -26624,14 +27000,6 @@
     "uoc": 6,
     "terms": [
       "T1C"
-    ]
-  },
-  {
-    "code": "MNGT5180",
-    "title": "Operationalising Strategy",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -26668,7 +27036,7 @@
   },
   {
     "code": "MNGT5234",
-    "title": "Data Analytics and Decision-making",
+    "title": "Data Analytics, AI and Decision-making",
     "uoc": 6,
     "terms": [
       "T3"
@@ -26723,6 +27091,14 @@
     ]
   },
   {
+    "code": "MNGT5520",
+    "title": "Quantitative Business Modelling for Managers",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "MNGT5522",
     "title": "Mergers and Acquisitions",
     "uoc": 6,
@@ -26741,17 +27117,11 @@
   },
   {
     "code": "MNGT5583",
-    "title": "Doing Sustainable Business in Australia",
+    "title": "Doing Business in Australia",
     "uoc": 6,
     "terms": [
       "U1"
     ]
-  },
-  {
-    "code": "MNGT5585",
-    "title": "Individual Study in Management",
-    "uoc": 6,
-    "terms": []
   },
   {
     "code": "MNGT5589",
@@ -27025,6 +27395,14 @@
     ]
   },
   {
+    "code": "MTRN4242",
+    "title": "Wearable and Flexible Robotics",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "MTRN9000",
     "title": "Research Thesis Mechatronic Engineering (Full-Time)",
     "uoc": 12,
@@ -27167,6 +27545,14 @@
     ]
   },
   {
+    "code": "MUSC2119",
+    "title": "Bollywood Beats: Beyond and Before",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "MUSC2706",
     "title": "Music Ensemble",
     "uoc": 6,
@@ -27254,6 +27640,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "MUSC3302",
+    "title": "Musical Transformations: Orchestration, Arrangement, Transcription and Recomposition",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -27377,27 +27771,11 @@
     ]
   },
   {
-    "code": "MUSC4101",
-    "title": "Critical Investigations in Music",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "MUSC4102",
     "title": "Critical Practice in Music",
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "MUSC4103",
-    "title": "Advanced Studies in Music History and Culture 1",
-    "uoc": 6,
-    "terms": [
-      "T1"
     ]
   },
   {
@@ -27575,11 +27953,27 @@
     ]
   },
   {
+    "code": "OPTM1133",
+    "title": "Assessment of the Visual System",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "OPTM2133",
     "title": "The Clinical Environment",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
+    ]
+  },
+  {
+    "code": "OPTM2207",
+    "title": "Biological Ageing and Disease Processes",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -27587,7 +27981,7 @@
     "title": "Optical Dispensing",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -27603,15 +27997,7 @@
     "title": "Vision Science in the Consulting Room",
     "uoc": 6,
     "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "OPTM3201",
-    "title": "Ocular Imaging and Applied Vision Science",
-    "uoc": 6,
-    "terms": [
-      "T1"
+      "T3"
     ]
   },
   {
@@ -27627,7 +28013,7 @@
     "title": "Working in Clinical Contexts",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -27901,7 +28287,7 @@
   },
   {
     "code": "PHAR3921",
-    "title": "Pharmacokinetics, Pharmacodynamics and Pharmacogenomics",
+    "title": "Pharmacokinetics and Pharmacogenomics",
     "uoc": 6,
     "terms": [
       "T1"
@@ -28114,10 +28500,10 @@
   },
   {
     "code": "PHCM9010",
-    "title": "Community Development",
+    "title": "Community Participation and Co-design",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -28162,21 +28548,19 @@
     ]
   },
   {
-    "code": "PHCM9103",
-    "title": "Independent Study",
-    "uoc": 6,
-    "terms": [
-      "T1",
-      "T2",
-      "T3"
-    ]
-  },
-  {
     "code": "PHCM9120",
     "title": "Qualitative Research Methods",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
+    ]
+  },
+  {
+    "code": "PHCM9129",
+    "title": "Prevention and Management of Chronic Disease",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -28211,7 +28595,6 @@
     "title": "Project",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -28402,22 +28785,6 @@
     ]
   },
   {
-    "code": "PHCM9615",
-    "title": "Principles and Practice of Primary Health Care",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "PHCM9626",
-    "title": "Inequalities, Inequities and Health",
-    "uoc": 6,
-    "terms": [
-      "T1"
-    ]
-  },
-  {
     "code": "PHCM9630",
     "title": "Public Health Perspectives of Indigenous Health",
     "uoc": 6,
@@ -28506,6 +28873,14 @@
     ]
   },
   {
+    "code": "PHCM9786",
+    "title": "Global Approaches to Cardiovascular Disease, Diabetes and Cancer Prevention",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "PHCM9788",
     "title": "Outbreak Investigation and Intelligence",
     "uoc": 6,
@@ -28523,10 +28898,10 @@
   },
   {
     "code": "PHCM9790",
-    "title": "Digital Health- Principles, Practice and Evidence",
+    "title": "Digital Health and AI",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
     ]
   },
   {
@@ -28534,7 +28909,15 @@
     "title": "Implementation Science",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T1"
+    ]
+  },
+  {
+    "code": "PHCM9792",
+    "title": "Injury Epidemiology, Prevention and Control",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -28700,6 +29083,46 @@
     ]
   },
   {
+    "code": "PHRM5011",
+    "title": "Advanced Clinical Practice 1",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "PHRM5012",
+    "title": "Pharmacy Placement 2",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "PHRM5021",
+    "title": "Advanced Clinical Practice 2",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "PHRM5022",
+    "title": "Pharmacy Management",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "PHRM5031",
+    "title": "Specialty Placement",
+    "uoc": 12,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "PHSL2101",
     "title": "Physiology 1A",
     "uoc": 6,
@@ -28733,7 +29156,7 @@
   },
   {
     "code": "PHSL3211",
-    "title": "Cardiovascular Physiology and Pathophysiology",
+    "title": "Cardiovascular Physiology and Clinical Applications",
     "uoc": 6,
     "terms": [
       "T2"
@@ -28895,6 +29318,14 @@
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "PHYS2117",
+    "title": "Introduction to Nuclear Physics",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -29427,8 +29858,7 @@
     "uoc": 6,
     "terms": [
       "T1A",
-      "T1B",
-      "T3C"
+      "T3B"
     ]
   },
   {
@@ -29437,8 +29867,7 @@
     "uoc": 6,
     "terms": [
       "T1A",
-      "T1C",
-      "T3B"
+      "T3C"
     ]
   },
   {
@@ -29456,6 +29885,7 @@
     "uoc": 3,
     "terms": [
       "U1",
+      "T1B",
       "T1C",
       "T2A"
     ]
@@ -29495,6 +29925,7 @@
     "terms": [
       "U1",
       "T1B",
+      "T1C",
       "T2A"
     ]
   },
@@ -29525,7 +29956,6 @@
     "title": "Practicum",
     "uoc": 6,
     "terms": [
-      "T1",
       "T2B",
       "T3"
     ]
@@ -29587,16 +30017,16 @@
     ]
   },
   {
-    "code": "POLS5131",
-    "title": "Political Violence, Insurgency and Terrorism",
+    "code": "POLS5132",
+    "title": "Gender in Global Politics",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
-    "code": "POLS5132",
-    "title": "Gender in Global Politics",
+    "code": "POLS5161",
+    "title": "Developing Countries and the International System",
     "uoc": 6,
     "terms": [
       "T3"
@@ -29681,16 +30111,16 @@
     ]
   },
   {
-    "code": "PSCY9901",
-    "title": "Law and Mental Health",
+    "code": "PSCY9902",
+    "title": "Psychiatry and Criminal Law",
     "uoc": 6,
     "terms": [
       "T1"
     ]
   },
   {
-    "code": "PSCY9904",
-    "title": "Forensic Mental Health Systems",
+    "code": "PSCY9903",
+    "title": "Violence",
     "uoc": 6,
     "terms": [
       "T3"
@@ -29705,19 +30135,19 @@
     ]
   },
   {
-    "code": "PSCY9912",
-    "title": "Substance Use Problems and Offending",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "PSCY9914",
-    "title": "Families, Children, and Adolescent Forensic Psychiatry",
+    "code": "PSCY9913",
+    "title": "Disordered and Criminal Sexual Behaviour",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "PSCY9917",
+    "title": "Unusual Forensic Behaviours and Special Groups",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -29773,7 +30203,8 @@
     "uoc": 6,
     "terms": [
       "U1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -29781,8 +30212,7 @@
     "title": "Psychology of Work",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -29798,7 +30228,9 @@
     "code": "PSYC1028",
     "title": "Psychology of Human Centred Design",
     "uoc": 6,
-    "terms": []
+    "terms": [
+      "T3"
+    ]
   },
   {
     "code": "PSYC1029",
@@ -29823,7 +30255,6 @@
     "title": "Psychological Science of Wellbeing",
     "uoc": 6,
     "terms": [
-      "T1",
       "T2"
     ]
   },
@@ -29939,7 +30370,7 @@
     "title": "Vision and Brain",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -30011,7 +30442,7 @@
   },
   {
     "code": "PSYC4073",
-    "title": "Psychology Honours Research Project",
+    "title": "Psychology Honours Research Project 12 Units of Credit",
     "uoc": 12,
     "terms": [
       "T2",
@@ -30032,14 +30463,6 @@
     "uoc": 6,
     "terms": [
       "T2"
-    ]
-  },
-  {
-    "code": "PSYC5116",
-    "title": "Wellbeing and Resilience",
-    "uoc": 6,
-    "terms": [
-      "KB"
     ]
   },
   {
@@ -30232,9 +30655,7 @@
     "title": "Research Thesis (Clinical) 1",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -30242,9 +30663,7 @@
     "title": "Research Thesis (Clinical) 2",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T2"
     ]
   },
   {
@@ -30252,8 +30671,6 @@
     "title": "Research Thesis (Clinical) 3",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
       "T3"
     ]
   },
@@ -30288,6 +30705,7 @@
     "title": "Professional and Ethical Practice (Clinical) 6",
     "uoc": 6,
     "terms": [
+      "U1",
       "T1",
       "T3"
     ]
@@ -30486,27 +30904,19 @@
     ]
   },
   {
-    "code": "PTRL4020",
-    "title": "Natural Gas Engineering",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "PTRL5010",
-    "title": "Natural Gas Engineering",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
     "code": "PTRL5100",
     "title": "Subsurface Geomechanics",
     "uoc": 6,
     "terms": [
       "T1"
+    ]
+  },
+  {
+    "code": "PTRL5102",
+    "title": "Digital Core Analysis",
+    "uoc": 6,
+    "terms": [
+      "T3"
     ]
   },
   {
@@ -30569,6 +30979,7 @@
     "title": "Mathematics Skills 2",
     "uoc": 6,
     "terms": [
+      "T1",
       "T2"
     ]
   },
@@ -30743,7 +31154,7 @@
     "title": "World Biennales: Field Trip",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2C"
     ]
   },
   {
@@ -30924,15 +31335,7 @@
     "title": "Perspectives in Medical Science",
     "uoc": 6,
     "terms": [
-      "T1"
-    ]
-  },
-  {
-    "code": "SCIF1680",
-    "title": "Improving Communication Skills for STEMM",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -31010,14 +31413,6 @@
     ]
   },
   {
-    "code": "SENG2011",
-    "title": "Workshop on Reasoning about Programs",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "SENG2021",
     "title": "Requirements and Design Workshop",
     "uoc": 6,
@@ -31027,7 +31422,7 @@
   },
   {
     "code": "SENG2991",
-    "title": "Software Workplace Practice 1",
+    "title": "Software Work Placement 1",
     "uoc": 6,
     "terms": [
       "T1"
@@ -31043,7 +31438,7 @@
   },
   {
     "code": "SENG3993",
-    "title": "Software Work Practice 2",
+    "title": "Software Work Placement 2",
     "uoc": 6,
     "terms": [
       "T1",
@@ -31052,7 +31447,7 @@
   },
   {
     "code": "SENG3994",
-    "title": "Software Work Practice 3",
+    "title": "Software Work Placement 3",
     "uoc": 6,
     "terms": [
       "T2",
@@ -31431,6 +31826,14 @@
     ]
   },
   {
+    "code": "SOLA4910",
+    "title": "Thesis Part A",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "SOLA4951",
     "title": "Research Thesis A",
     "uoc": 4,
@@ -31530,7 +31933,7 @@
     "title": "Advanced Solar Cell Characterisation",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T3"
     ]
   },
   {
@@ -31618,16 +32021,8 @@
     ]
   },
   {
-    "code": "SOMS1012",
-    "title": "Human Structure and Function 1",
-    "uoc": 6,
-    "terms": [
-      "T2"
-    ]
-  },
-  {
-    "code": "SOMS1013",
-    "title": "Human Structure and Function 2",
+    "code": "SOLA9914",
+    "title": "Master Project A",
     "uoc": 6,
     "terms": [
       "T3"
@@ -31646,6 +32041,15 @@
     "title": "Human Systems 2",
     "uoc": 6,
     "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "SOMS2003",
+    "title": "The Research Enterprise: From Ideas and Funding to Responsible Innovation in Biomedical Science",
+    "uoc": 6,
+    "terms": [
+      "T1",
       "T3"
     ]
   },
@@ -31695,6 +32099,22 @@
       "U1",
       "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "SOMS4003",
+    "title": "School of Biomedical Sciences Honours (Full-Time)",
+    "uoc": 18,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "SOMS4004",
+    "title": "School of Biomedical Sciences Honours (Part-Time)",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -31769,10 +32189,18 @@
   },
   {
     "code": "SOSS2008",
-    "title": "Leadership and Work-Based Learning",
+    "title": "Making Your Experience Count: Reflective Leadership and Professional Learning",
     "uoc": 6,
     "terms": [
-      "T1",
+      "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "SOSS2510",
+    "title": "Politics of Digital Governance",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -31815,6 +32243,23 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "SOSS3025",
+    "title": "Social Sciences Internship",
+    "uoc": 6,
+    "terms": [
+      "T1",
+      "T3"
+    ]
+  },
+  {
+    "code": "SOSS3510",
+    "title": "Big Data and Society",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -31916,6 +32361,14 @@
     ]
   },
   {
+    "code": "SRAP5005",
+    "title": "Policy, AI and Digital Governance",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "SRAP5018",
     "title": "Power, Politics and Policy",
     "uoc": 6,
@@ -31956,6 +32409,14 @@
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "SRAP5106",
+    "title": "Academic Writing in the Social Sciences",
+    "uoc": 6,
+    "terms": [
+      "T1"
     ]
   },
   {
@@ -32185,6 +32646,14 @@
     ]
   },
   {
+    "code": "SWCH9015",
+    "title": "Child and Adolescent Gynaecology",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "SWCH9016",
     "title": "Cancer in Women",
     "uoc": 6,
@@ -32281,7 +32750,6 @@
     "title": "UNSW Tax and Business Advisory Clinic",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -32292,7 +32760,6 @@
     "title": "UNSW Tax and Business Advisory Clinic: Advanced",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -32339,11 +32806,21 @@
     ]
   },
   {
+    "code": "TABL4602",
+    "title": "Thesis C",
+    "uoc": 12,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
     "code": "TABL4722",
     "title": "Special Topic in Taxation",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32371,11 +32848,11 @@
     ]
   },
   {
-    "code": "TABL5509",
-    "title": "Tax Controversy",
+    "code": "TABL5506",
+    "title": "Tax Administration",
     "uoc": 6,
     "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -32387,19 +32864,11 @@
     ]
   },
   {
-    "code": "TABL5523",
-    "title": "GST and Indirect Taxes",
+    "code": "TABL5527",
+    "title": "Taxation Strategies in Financial Planning",
     "uoc": 6,
     "terms": [
-      "T3"
-    ]
-  },
-  {
-    "code": "TABL5537",
-    "title": "Tax Treaties and Multilateral Obligations",
-    "uoc": 6,
-    "terms": [
-      "T2"
+      "T1"
     ]
   },
   {
@@ -32412,11 +32881,11 @@
     ]
   },
   {
-    "code": "TABL5544",
-    "title": "Comparative Tax Systems",
+    "code": "TABL5550",
+    "title": "Transfer Pricing and International Tax Controversy",
     "uoc": 6,
     "terms": [
-      "T3"
+      "T2"
     ]
   },
   {
@@ -32479,7 +32948,9 @@
     "title": "Research Methods in Taxation and Business Law",
     "uoc": 6,
     "terms": [
-      "T1"
+      "T1",
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32488,7 +32959,8 @@
     "uoc": 6,
     "terms": [
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32496,7 +32968,6 @@
     "title": "UNSW Tax and Business Advisory Clinic",
     "uoc": 6,
     "terms": [
-      "U1",
       "T1",
       "T2",
       "T3"
@@ -32509,7 +32980,8 @@
     "terms": [
       "U1R",
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32530,7 +33002,8 @@
     "terms": [
       "U1R",
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32540,7 +33013,8 @@
     "terms": [
       "U1R",
       "T1",
-      "T2"
+      "T2",
+      "T3"
     ]
   },
   {
@@ -32652,9 +33126,7 @@
     "title": "Special Topics in Telecommunications 1",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -32662,9 +33134,7 @@
     "title": "Special Topics in Telecommunications 2",
     "uoc": 6,
     "terms": [
-      "T1",
-      "T2",
-      "T3"
+      "T1"
     ]
   },
   {
@@ -32717,14 +33187,6 @@
     ]
   },
   {
-    "code": "VISN1221",
-    "title": "Visual Optics",
-    "uoc": 6,
-    "terms": [
-      "T3"
-    ]
-  },
-  {
     "code": "VISN2111",
     "title": "Ocular Anatomy and Physiology",
     "uoc": 6,
@@ -32741,8 +33203,8 @@
     ]
   },
   {
-    "code": "VISN3111",
-    "title": "Development and Aging of the Visual System",
+    "code": "VISN3311",
+    "title": "Innovation in Vision Science",
     "uoc": 6,
     "terms": [
       "T1"
@@ -32816,6 +33278,14 @@
     ]
   },
   {
+    "code": "WBUS1000",
+    "title": "Microeconomics 1 (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
     "code": "WCAN1000",
     "title": "Organisational Behaviour (Bengaluru)",
     "uoc": 6,
@@ -32832,6 +33302,14 @@
     ]
   },
   {
+    "code": "WCAN1002",
+    "title": "Introduction to Accounting (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
     "code": "WCAN1003",
     "title": "Foundations of Management (Bengaluru)",
     "uoc": 6,
@@ -32842,6 +33320,54 @@
   {
     "code": "WCAN1100",
     "title": "Fundamentals of Data Analysis (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WCAN2000",
+    "title": "Business Law (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WCAN2002",
+    "title": "Managing People Across Cultures (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WCAN2003",
+    "title": "International Business (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WCAN2006",
+    "title": "Innovation and Organisation (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WCAN3004",
+    "title": "Financial Management (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WCAN3008",
+    "title": "Project Management (Bengaluru)",
     "uoc": 6,
     "terms": [
       "BA"
@@ -32864,6 +33390,30 @@
     ]
   },
   {
+    "code": "WCAN9002",
+    "title": "Software Security Lifecycle (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WCAN9003",
+    "title": "Cyber Defence: Network Security Operations (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WCAN9004",
+    "title": "Digital Forensics (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
     "code": "WCAN9005",
     "title": "Big Data and Decision Analytics for Security (Bengaluru)",
     "uoc": 6,
@@ -32876,12 +33426,53 @@
     "title": "Project Report - Cyber Security (Bengaluru)",
     "uoc": 6,
     "terms": [
+      "BP",
       "BA"
     ]
   },
   {
     "code": "WENG1000",
     "title": "Programming Fundamentals (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WENG1002",
+    "title": "Software Engineering Fundamentals (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WENG2000",
+    "title": "Software Construction: Techniques and Tools (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WENG2001",
+    "title": "Software Design and Architecture (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WENG2002",
+    "title": "Data Structures and Algorithms (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WENG3000",
+    "title": "Algorithm Design and Analysis (Bengaluru)",
     "uoc": 6,
     "terms": [
       "BA"
@@ -32898,6 +33489,38 @@
   {
     "code": "WSCI1001",
     "title": "Mathematics 1A (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WSCI1002",
+    "title": "Mathematics 1B (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WSCI1003",
+    "title": "Introduction to Data Science and Decisions (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BP"
+    ]
+  },
+  {
+    "code": "WSCI2000",
+    "title": "Linear Algebra (Bengaluru)",
+    "uoc": 6,
+    "terms": [
+      "BA"
+    ]
+  },
+  {
+    "code": "WSCI2001",
+    "title": "Theory of Statistics (Bengaluru)",
     "uoc": 6,
     "terms": [
       "BA"
@@ -32960,6 +33583,15 @@
     ]
   },
   {
+    "code": "ZBUS2208",
+    "title": "Innovation and Organisation",
+    "uoc": 6,
+    "terms": [
+      "Z1",
+      "Z2"
+    ]
+  },
+  {
     "code": "ZBUS2302",
     "title": "Leadership",
     "uoc": 6,
@@ -32984,21 +33616,11 @@
     ]
   },
   {
-    "code": "ZBUS2901",
-    "title": "Business Research",
+    "code": "ZBUS3101",
+    "title": "Legal Aspects of Risk Management",
     "uoc": 6,
     "terms": [
-      "Z1",
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZBUS2902",
-    "title": "Research Project in Business 1",
-    "uoc": 6,
-    "terms": [
-      "Z1",
-      "Z2"
+      "Z1"
     ]
   },
   {
@@ -33042,14 +33664,6 @@
     ]
   },
   {
-    "code": "ZBUS3108",
-    "title": "Business Strategy Implementation",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
     "code": "ZBUS3207",
     "title": "Management and Governance in Developing Countries",
     "uoc": 6,
@@ -33058,16 +33672,24 @@
     ]
   },
   {
-    "code": "ZBUS3303",
-    "title": "Logistics Management",
+    "code": "ZBUS3208",
+    "title": "Marketing and Communications",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z2"
     ]
   },
   {
-    "code": "ZBUS3310",
-    "title": "Emotion at Work",
+    "code": "ZBUS3302",
+    "title": "Defence Economics",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZBUS3303",
+    "title": "Logistics Management",
     "uoc": 6,
     "terms": [
       "Z1"
@@ -33149,9 +33771,7 @@
     "code": "ZBUS8103",
     "title": "Strategic Human Resources",
     "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
+    "terms": []
   },
   {
     "code": "ZBUS8108",
@@ -33178,16 +33798,8 @@
     ]
   },
   {
-    "code": "ZBUS8114",
-    "title": "Leadership of Safe and Healthy Work",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
     "code": "ZBUS8115",
-    "title": "Public Service Performance and Evaluation",
+    "title": "Program Evaluation",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -33215,14 +33827,6 @@
     "title": "Economic World View",
     "uoc": 6,
     "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZBUS8149",
-    "title": "Finance for Decision-Making",
-    "uoc": 6,
-    "terms": [
       "Z1"
     ]
   },
@@ -33243,14 +33847,6 @@
     ]
   },
   {
-    "code": "ZBUS8204",
-    "title": "Marketing and Communications",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
     "code": "ZBUS8205",
     "title": "Business Ethics",
     "uoc": 6,
@@ -33259,20 +33855,11 @@
     ]
   },
   {
-    "code": "ZBUS8208",
-    "title": "Humanitarian Logistics",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
     "code": "ZBUS8210",
     "title": "Critical Analysis",
     "uoc": 6,
     "terms": [
-      "Z1",
-      "Z2"
+      "Z1"
     ]
   },
   {
@@ -33394,7 +33981,8 @@
     "title": "Asset Management",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z1",
+      "Z2"
     ]
   },
   {
@@ -33403,6 +33991,14 @@
     "uoc": 6,
     "terms": [
       "Z1"
+    ]
+  },
+  {
+    "code": "ZBUS8913",
+    "title": "Leadership, Change and Innovation",
+    "uoc": 6,
+    "terms": [
+      "Z2"
     ]
   },
   {
@@ -33440,6 +34036,38 @@
       "U1R",
       "T1",
       "T2",
+      "T3"
+    ]
+  },
+  {
+    "code": "ZCSY8701",
+    "title": "Mission Engineering Foundation and Practice",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "ZCSY8702",
+    "title": "Digital Engineering Foundation, Theory and Practice",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "ZCSY8703",
+    "title": "Digital Engineering Governance",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
+    "code": "ZCSY8704",
+    "title": "Data Engineering",
+    "uoc": 6,
+    "terms": [
       "T3"
     ]
   },
@@ -33824,7 +34452,16 @@
     "title": "Engineering and Technology Vertically Integrated Project (UNSW Canberra)",
     "uoc": 3,
     "terms": [
-      "Z1"
+      "Z1",
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZEIT3404",
+    "title": "Simulation",
+    "uoc": 6,
+    "terms": [
+      "Z2"
     ]
   },
   {
@@ -33949,31 +34586,31 @@
   },
   {
     "code": "ZEIT3750",
-    "title": "Naval Architecture Practice, Hydrostatics and Stability",
+    "title": "Hydrostatics, Stability and Practice",
     "uoc": 6,
     "terms": [
       "Z1"
     ]
   },
   {
-    "code": "ZEIT3751",
-    "title": "Ship Hydrodynamics",
+    "code": "ZEIT3754",
+    "title": "Resistance and Propulsion",
+    "uoc": 6,
+    "terms": [
+      "Z1"
+    ]
+  },
+  {
+    "code": "ZEIT3755",
+    "title": "Marine Engineering and Systems",
     "uoc": 6,
     "terms": [
       "Z2"
     ]
   },
   {
-    "code": "ZEIT3752",
-    "title": "Ship Structures",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZEIT3753",
-    "title": "Ship Design Fundamentals",
+    "code": "ZEIT3756",
+    "title": "Seakeeping and Manoeuvring",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -34148,20 +34785,6 @@
     ]
   },
   {
-    "code": "ZEIT4217",
-    "title": "Occasional Option 3",
-    "uoc": 6,
-    "terms": []
-  },
-  {
-    "code": "ZEIT4218",
-    "title": "Occasional Option 4",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
     "code": "ZEIT4225",
     "title": "Satellite Communications",
     "uoc": 6,
@@ -34292,6 +34915,14 @@
     "uoc": 6,
     "terms": [
       "Z1"
+    ]
+  },
+  {
+    "code": "ZEIT4607",
+    "title": "Engineering Economics",
+    "uoc": 6,
+    "terms": [
+      "U2"
     ]
   },
   {
@@ -34619,7 +35250,7 @@
     "title": "Space Propulsion",
     "uoc": 6,
     "terms": [
-      "Z2"
+      "Z1"
     ]
   },
   {
@@ -34675,7 +35306,10 @@
     "code": "ZEIT8238",
     "title": "Systems Engineering Knowledge",
     "uoc": 3,
-    "terms": []
+    "terms": [
+      "Z1",
+      "Z2"
+    ]
   },
   {
     "code": "ZEIT8239",
@@ -34690,7 +35324,10 @@
     "code": "ZEIT8240",
     "title": "Requirements Practice Knowledge",
     "uoc": 3,
-    "terms": []
+    "terms": [
+      "Z1",
+      "Z2"
+    ]
   },
   {
     "code": "ZEIT8241",
@@ -34705,7 +35342,10 @@
     "code": "ZEIT8244",
     "title": "Systems Thinking and Modelling Knowledge",
     "uoc": 3,
-    "terms": []
+    "terms": [
+      "Z1",
+      "Z2"
+    ]
   },
   {
     "code": "ZEIT8245",
@@ -34720,7 +35360,10 @@
     "code": "ZEIT8246",
     "title": "Test and Evaluation Knowledge",
     "uoc": 3,
-    "terms": []
+    "terms": [
+      "Z1",
+      "Z2"
+    ]
   },
   {
     "code": "ZEIT8247",
@@ -34733,7 +35376,7 @@
   },
   {
     "code": "ZEIT8260",
-    "title": "Project Report - Cyber Security (Part Time)",
+    "title": "Project Report - Cyber Security",
     "uoc": 6,
     "terms": [
       "Z1",
@@ -34835,7 +35478,8 @@
     "title": "Systems Thinking and Modelling",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z1",
+      "Z2"
     ]
   },
   {
@@ -34885,6 +35529,12 @@
     "terms": [
       "Z1"
     ]
+  },
+  {
+    "code": "ZEIT8506",
+    "title": "Weapons Engineering",
+    "uoc": 6,
+    "terms": []
   },
   {
     "code": "ZEIT8510",
@@ -35019,7 +35669,7 @@
   },
   {
     "code": "ZGEN2801",
-    "title": "Strategy, Management and Leadership",
+    "title": "Strategic Leadership and Adaptive Management",
     "uoc": 6,
     "terms": [
       "U2",
@@ -35036,7 +35686,7 @@
   },
   {
     "code": "ZHSS1202",
-    "title": "History 1B: A History of Warfare",
+    "title": "History 1B: Making of the Modern World: From the End of the Cold War to the Present",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35075,24 +35725,72 @@
     ]
   },
   {
-    "code": "ZHSS2120",
-    "title": "Heroism, Banditry and Manhood in Popular Culture",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS2230",
-    "title": "Contemporary African History",
+    "code": "ZHSS1701",
+    "title": "Military Philosophy 1A – Classical and Early Modern Strategy and Strategists",
     "uoc": 6,
     "terms": [
       "Z1"
     ]
   },
   {
-    "code": "ZHSS2236",
-    "title": "The Cold War",
+    "code": "ZHSS1702",
+    "title": "Military Philosophy 1B – Modern Strategy and Strategists",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS1801",
+    "title": "Military Studies 1A - The Evolution of Warfare",
+    "uoc": 6,
+    "terms": [
+      "Z1"
+    ]
+  },
+  {
+    "code": "ZHSS1802",
+    "title": "Military Studies 1B – War and the Modern World",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS2224",
+    "title": "The Road to Ruin? Germany 1700-1933",
+    "uoc": 6,
+    "terms": [
+      "Z1"
+    ]
+  },
+  {
+    "code": "ZHSS2229",
+    "title": "Russian History: Medieval to Modern Times",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS2403",
+    "title": "China Rising: State and Society",
+    "uoc": 6,
+    "terms": [
+      "Z1"
+    ]
+  },
+  {
+    "code": "ZHSS2410",
+    "title": "Modern Political Ideologies",
+    "uoc": 6,
+    "terms": [
+      "Z1"
+    ]
+  },
+  {
+    "code": "ZHSS2424",
+    "title": "The Application of Air Power",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35103,16 +35801,9 @@
     "title": "The Theory and Application of Land Power",
     "uoc": 6,
     "terms": [
+      "U2",
       "Z1",
       "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS2427",
-    "title": "Politics of the Great Powers",
-    "uoc": 6,
-    "terms": [
-      "Z1"
     ]
   },
   {
@@ -35120,29 +35811,15 @@
     "title": "Indonesia: State and Society",
     "uoc": 6,
     "terms": [
-      "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS2506",
-    "title": "Development Policy & Social Contexts in Indonesia",
-    "uoc": 6,
-    "terms": []
-  },
-  {
-    "code": "ZHSS2507",
-    "title": "Japan and North East Asian Dynamics",
-    "uoc": 6,
-    "terms": [
       "Z2"
     ]
   },
   {
-    "code": "ZHSS2509",
-    "title": "Introduction to Indo-Pacific Societies",
+    "code": "ZHSS2544",
+    "title": "India in the Indo-Pacific - Ideas, Actors and Foreign Policy",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z2"
     ]
   },
   {
@@ -35154,30 +35831,8 @@
     ]
   },
   {
-    "code": "ZHSS3121",
-    "title": "Classic Literary Texts",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS3138",
-    "title": "War Literature and Film",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS3202",
-    "title": "Preliminary Honours History: Methodology, Research and Writing",
-    "uoc": 6,
-    "terms": []
-  },
-  {
-    "code": "ZHSS3204",
-    "title": "Introduction to Space: Security, History and Politics",
+    "code": "ZHSS3211",
+    "title": "The Second World War",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35188,87 +35843,47 @@
     "title": "Australian Military History 1788 to the Present",
     "uoc": 6,
     "terms": [
-      "U2"
+      "Z1"
     ]
   },
   {
-    "code": "ZHSS3231",
-    "title": "First World War",
+    "code": "ZHSS3414",
+    "title": "Regional Security Issues",
     "uoc": 6,
     "terms": [
       "Z2"
     ]
   },
   {
-    "code": "ZHSS3238",
-    "title": "Winners and Losers in World Economic History",
+    "code": "ZHSS3416",
+    "title": "Building Southeast Asia: Politics, Society and Culture",
     "uoc": 6,
     "terms": [
       "Z1"
     ]
   },
   {
-    "code": "ZHSS3241",
-    "title": "Secrets and Spies: Intelligence Activities Throughout History",
+    "code": "ZHSS3421",
+    "title": "Topics in Political Philosophy",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS3435",
+    "title": "Contemporary Security Studies",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS3508",
+    "title": "Australia and International Rules-Based Order",
     "uoc": 6,
     "terms": [
       "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS3301",
-    "title": "Indonesian 3A",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS3302",
-    "title": "Indonesian 3B",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS3418",
-    "title": "Complex Peacekeeping Operations",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS3427",
-    "title": "National Military Power and Joint Warfare",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS3437",
-    "title": "Politics of the USA",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS3502",
-    "title": "Civil-State-Military Relations in Indonesia",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
-    "code": "ZHSS3506",
-    "title": "Indispensable Nation: The United States in the Indo-Pacific",
-    "uoc": 6,
-    "terms": [
-      "Z2"
     ]
   },
   {
@@ -35368,9 +35983,9 @@
     ]
   },
   {
-    "code": "ZHSS4011",
-    "title": "Indonesian Studies Special Topic",
-    "uoc": 9,
+    "code": "ZHSS8102",
+    "title": "American Empire",
+    "uoc": 6,
     "terms": [
       "Z1"
     ]
@@ -35384,8 +35999,8 @@
     ]
   },
   {
-    "code": "ZHSS8127",
-    "title": "Foundations of Information Warfare",
+    "code": "ZHSS8125",
+    "title": "Strategic Communication",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35416,27 +36031,43 @@
     ]
   },
   {
-    "code": "ZHSS8210",
-    "title": "Genocide: Perception and Intervention",
+    "code": "ZHSS8221",
+    "title": "The Development of the Art of War: A Survey",
     "uoc": 6,
     "terms": [
       "Z2"
     ]
   },
   {
-    "code": "ZHSS8220",
-    "title": "Fighting the Second World War",
+    "code": "ZHSS8223",
+    "title": "The First World War 1914-1919",
+    "uoc": 6,
+    "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS8225",
+    "title": "Australian Military History: An Introduction",
     "uoc": 6,
     "terms": [
       "Z1"
     ]
   },
   {
-    "code": "ZHSS8221",
-    "title": "The Development of the Art of War: A Survey",
+    "code": "ZHSS8231",
+    "title": "The History of Special Operations",
     "uoc": 6,
     "terms": [
       "Z2"
+    ]
+  },
+  {
+    "code": "ZHSS8233",
+    "title": "Most Secret: Intelligence in the World",
+    "uoc": 6,
+    "terms": [
+      "Z1"
     ]
   },
   {
@@ -35478,12 +36109,12 @@
     "title": "Australian Defence Policy: Concepts and Challenges",
     "uoc": 6,
     "terms": [
-      "Z2"
+      "Z1"
     ]
   },
   {
-    "code": "ZHSS8437",
-    "title": "Global Justice and World Politics",
+    "code": "ZHSS8412",
+    "title": "International Peacekeeping Operations",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35492,14 +36123,6 @@
   {
     "code": "ZHSS8441",
     "title": "Cyber-Security and World Politics",
-    "uoc": 6,
-    "terms": [
-      "Z1"
-    ]
-  },
-  {
-    "code": "ZHSS8453",
-    "title": "Culture and Conflict",
     "uoc": 6,
     "terms": [
       "Z1"
@@ -35526,7 +36149,7 @@
     "title": "Cyber Policy in China",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z2"
     ]
   },
   {
@@ -35538,14 +36161,6 @@
     ]
   },
   {
-    "code": "ZHSS8460",
-    "title": "Power and Australian Government Policy",
-    "uoc": 6,
-    "terms": [
-      "Z2"
-    ]
-  },
-  {
     "code": "ZHSS8461",
     "title": "GRIM Threats (Guerrilla, Revolutionary, Insurgent and Militia) and Irregular Warfare",
     "uoc": 6,
@@ -35554,22 +36169,16 @@
     ]
   },
   {
-    "code": "ZHSS8462",
-    "title": "Ethics in Special, Complex and Irregular Military Operations",
+    "code": "ZHSS8504",
+    "title": "Space Cooperation, Conflict and Competition",
     "uoc": 6,
     "terms": [
-      "Z2"
+      "Z1"
     ]
   },
   {
-    "code": "ZHSS8464",
-    "title": "Cyberspace, National Security and Law",
-    "uoc": 6,
-    "terms": []
-  },
-  {
-    "code": "ZHSS8504",
-    "title": "Space Cooperation, Conflict and Competition",
+    "code": "ZHSS8506",
+    "title": "Gender and Power in the Indo-Pacific: Key Debates",
     "uoc": 6,
     "terms": [
       "Z1"
@@ -35632,16 +36241,6 @@
     ]
   },
   {
-    "code": "ZINT9001",
-    "title": "Postgraduate Research Preparation Course",
-    "uoc": 0,
-    "terms": [
-      "T1",
-      "T2",
-      "T3"
-    ]
-  },
-  {
     "code": "ZPEM1101",
     "title": "Chemistry 1A",
     "uoc": 6,
@@ -35659,7 +36258,7 @@
   },
   {
     "code": "ZPEM1201",
-    "title": "Geography 1A",
+    "title": "Geography 1A: Situational Awareness between Environment and Society",
     "uoc": 6,
     "terms": [
       "Z1"
@@ -35667,7 +36266,7 @@
   },
   {
     "code": "ZPEM1202",
-    "title": "Geography 1B",
+    "title": "Geography 1B: Power, Geopolitics, and Climate Change",
     "uoc": 6,
     "terms": [
       "Z2"
@@ -35687,7 +36286,6 @@
     "title": "Mathematics 1B",
     "uoc": 6,
     "terms": [
-      "U2",
       "Z2"
     ]
   },
@@ -35705,7 +36303,6 @@
     "title": "Engineering Mathematics 1B",
     "uoc": 6,
     "terms": [
-      "U2",
       "Z2"
     ]
   },
@@ -35715,14 +36312,6 @@
     "uoc": 6,
     "terms": [
       "Z1"
-    ]
-  },
-  {
-    "code": "ZPEM1402",
-    "title": "Introduction to Oceanography",
-    "uoc": 6,
-    "terms": [
-      "U2"
     ]
   },
   {
@@ -35770,7 +36359,6 @@
     "title": "Contemporary Issues in Science",
     "uoc": 6,
     "terms": [
-      "Z1",
       "Z2"
     ]
   },
@@ -35871,6 +36459,14 @@
     ]
   },
   {
+    "code": "ZPEM2400",
+    "title": "Introduction to Oceanography",
+    "uoc": 6,
+    "terms": [
+      "U2"
+    ]
+  },
+  {
     "code": "ZPEM2401",
     "title": "Australian Waters and their Dynamics",
     "uoc": 6,
@@ -35908,6 +36504,14 @@
     "uoc": 6,
     "terms": [
       "Z2"
+    ]
+  },
+  {
+    "code": "ZPEM2513",
+    "title": "Nuclear Safety Fundamentals",
+    "uoc": 6,
+    "terms": [
+      "U2"
     ]
   },
   {
@@ -35996,7 +36600,7 @@
     "title": "Mathematical Methods for Differential Equations",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z2"
     ]
   },
   {
@@ -36071,7 +36675,6 @@
     "title": "Science Honours Research 2",
     "uoc": 24,
     "terms": [
-      "U2",
       "Z1",
       "Z2"
     ]
@@ -36144,7 +36747,8 @@
     "title": "Mathematics and Statistics Honours Special Topic 1",
     "uoc": 6,
     "terms": [
-      "Z1"
+      "Z1",
+      "Z2"
     ]
   },
   {
@@ -36222,6 +36826,15 @@
     "title": "Counter IED and Forensic Investigation of Explosives",
     "uoc": 6,
     "terms": [
+      "Z2"
+    ]
+  },
+  {
+    "code": "ZPEM8105",
+    "title": "Hypersonic and Guided Weapons Capability",
+    "uoc": 6,
+    "terms": [
+      "Z1",
       "Z2"
     ]
   },
@@ -36384,6 +36997,14 @@
     ]
   },
   {
+    "code": "ZSPS2117",
+    "title": "Cyber Security Entrepreneurship",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ZSPS2118",
     "title": "Machine Learning for Cyber Security",
     "uoc": 6,
@@ -36400,6 +37021,14 @@
     ]
   },
   {
+    "code": "ZSPS2121",
+    "title": "Deep Learning for Cyber Security",
+    "uoc": 6,
+    "terms": [
+      "T2"
+    ]
+  },
+  {
     "code": "ZSPS2122",
     "title": "Trustworthy AI for Cyber Security",
     "uoc": 6,
@@ -36408,11 +37037,59 @@
     ]
   },
   {
+    "code": "ZSPS3110",
+    "title": "Human-Centric Cyber Security",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
     "code": "ZSPS3111",
     "title": "Digital Forensics",
     "uoc": 6,
     "terms": [
       "T3"
+    ]
+  },
+  {
+    "code": "ZSPS3112",
+    "title": "Internet of Things and Network Security",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "ZSPS3113",
+    "title": "Cloud Computing and Security",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "ZSPS3114",
+    "title": "Critical Infrastructure Protection",
+    "uoc": 6,
+    "terms": [
+      "T1"
+    ]
+  },
+  {
+    "code": "ZSPS3115",
+    "title": "Advanced Ethical Hacking and Penetration Testing",
+    "uoc": 6,
+    "terms": [
+      "T3"
+    ]
+  },
+  {
+    "code": "ZSPS3117",
+    "title": "Cyber Security Industry Project 2",
+    "uoc": 6,
+    "terms": [
+      "T2"
     ]
   },
   {
@@ -36500,11 +37177,19 @@
     ]
   },
   {
+    "code": "ZZAD5031",
+    "title": "Philosophy of AI",
+    "uoc": 6,
+    "terms": [
+      "KN"
+    ]
+  },
+  {
     "code": "ZZBU0031",
     "title": "AI Fluency",
     "uoc": 6,
     "terms": [
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36512,6 +37197,41 @@
     "title": "Responsible AI for Business and Society",
     "uoc": 6,
     "terms": [
+      "KN"
+    ]
+  },
+  {
+    "code": "ZZBU0033",
+    "title": "Developing Strategy for AI",
+    "uoc": 6,
+    "terms": [
+      "KB",
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZBU0034",
+    "title": "Computational Thinking and AI",
+    "uoc": 6,
+    "terms": [
+      "KF",
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZBU0035",
+    "title": "Leading AI-Enabled Change",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
+    "code": "ZZBU0036",
+    "title": "Risk Management and Governance in the Age of AI",
+    "uoc": 6,
+    "terms": [
+      "KF",
       "KV"
     ]
   },
@@ -36528,7 +37248,8 @@
     "title": "Managing Yourself and Others",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -36536,7 +37257,8 @@
     "title": "Financial Management",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -36544,8 +37266,7 @@
     "title": "Business Economics",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36553,8 +37274,7 @@
     "title": "Foundations of Marketing",
     "uoc": 6,
     "terms": [
-      "KF",
-      "KV"
+      "KN"
     ]
   },
   {
@@ -36562,8 +37282,7 @@
     "title": "Strategies for Disruption",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36580,7 +37299,8 @@
     "title": "Managing with Digital Technology",
     "uoc": 6,
     "terms": [
-      "KF"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -36605,7 +37325,8 @@
     "title": "Employee Wellbeing and Engagement",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -36613,8 +37334,7 @@
     "title": "Sustainability and Human Resources",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36622,8 +37342,7 @@
     "title": "Human Resources Analytics",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36631,7 +37350,8 @@
     "title": "Attracting, Evaluating and Retaining Talent",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -36639,7 +37359,8 @@
     "title": "Diversity, Equity and Inclusion",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -36647,8 +37368,7 @@
     "title": "Human Resource Information Systems",
     "uoc": 6,
     "terms": [
-      "KF",
-      "KV"
+      "KN"
     ]
   },
   {
@@ -36656,7 +37376,8 @@
     "title": "Strategic Rewards and Performance Management",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -36664,8 +37385,7 @@
     "title": "Change Management",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -36682,8 +37402,7 @@
     "title": "Organisational Development",
     "uoc": 6,
     "terms": [
-      "KF",
-      "KV"
+      "KN"
     ]
   },
   {
@@ -36700,7 +37419,8 @@
     "title": "Leadership Development",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -36708,8 +37428,7 @@
     "title": "Introduction to Employment Law",
     "uoc": 6,
     "terms": [
-      "KF",
-      "KV"
+      "KN"
     ]
   },
   {
@@ -36737,7 +37456,6 @@
     "uoc": 6,
     "terms": [
       "KB",
-      "KJ",
       "KR"
     ]
   },
@@ -36755,8 +37473,8 @@
     "title": "Data Visualisation and Communication",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ",
+      "KV"
     ]
   },
   {
@@ -36764,7 +37482,7 @@
     "title": "Analytics and Consulting",
     "uoc": 6,
     "terms": [
-      "KF",
+      "KB",
       "KR"
     ]
   },
@@ -36782,7 +37500,8 @@
     "title": "Predictive Analytics",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KN"
     ]
   },
   {
@@ -36817,7 +37536,8 @@
     "title": "Database Management",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -36841,7 +37561,7 @@
   },
   {
     "code": "ZZBU8502",
-    "title": "Decentralised Finance",
+    "title": "Cryptocurrency and Blockchain Technology",
     "uoc": 6,
     "terms": [
       "KJ",
@@ -36854,14 +37574,6 @@
     "uoc": 6,
     "terms": [
       "KB"
-    ]
-  },
-  {
-    "code": "ZZBU8504",
-    "title": "Technical Tools for FinTech",
-    "uoc": 6,
-    "terms": [
-      "KF"
     ]
   },
   {
@@ -36886,6 +37598,7 @@
     "title": "Tech Disruption in Funding and Lending",
     "uoc": 6,
     "terms": [
+      "KF",
       "KR"
     ]
   },
@@ -36984,8 +37697,40 @@
     "title": "Decision Making in Analytics",
     "uoc": 6,
     "terms": [
-      "KB",
       "KN"
+    ]
+  },
+  {
+    "code": "ZZCA8101",
+    "title": "Strategic Leadership",
+    "uoc": 6,
+    "terms": [
+      "KB",
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZCA8103",
+    "title": "IT Project Management and Governance",
+    "uoc": 6,
+    "terms": [
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZCA8105",
+    "title": "IT Systems Fundamentals",
+    "uoc": 6,
+    "terms": [
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZCA8145",
+    "title": "Environmental, Social and Governance for Projects",
+    "uoc": 6,
+    "terms": [
+      "KJ"
     ]
   },
   {
@@ -36993,7 +37738,7 @@
     "title": "The Business of Managing Projects",
     "uoc": 6,
     "terms": [
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -37001,7 +37746,15 @@
     "title": "Project Change Management",
     "uoc": 6,
     "terms": [
-      "KV"
+      "KN"
+    ]
+  },
+  {
+    "code": "ZZCA8300",
+    "title": "Program and Portfolio Management",
+    "uoc": 6,
+    "terms": [
+      "KR"
     ]
   },
   {
@@ -37009,7 +37762,8 @@
     "title": "Project Risk Management",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -37017,8 +37771,7 @@
     "title": "Project Administration",
     "uoc": 6,
     "terms": [
-      "KF",
-      "KV"
+      "KN"
     ]
   },
   {
@@ -37026,8 +37779,7 @@
     "title": "Project Management Body of Knowledge",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KR"
+      "KJ"
     ]
   },
   {
@@ -37035,7 +37787,17 @@
     "title": "Project Schedule and Budget Control",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZCA8401",
+    "title": "Digital Transformation in AI",
+    "uoc": 6,
+    "terms": [
+      "KF",
+      "KV"
     ]
   },
   {
@@ -37061,7 +37823,7 @@
     "title": "Cyber Operations",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KJ"
     ]
   },
   {
@@ -37069,7 +37831,7 @@
     "title": "Cyber Risk and Resilience",
     "uoc": 6,
     "terms": [
-      "KR"
+      "KN"
     ]
   },
   {
@@ -37077,7 +37839,8 @@
     "title": "Management and Leadership Capstone Project",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -37085,7 +37848,7 @@
     "title": "Digital Forensics",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KJ"
     ]
   },
   {
@@ -37093,7 +37856,8 @@
     "title": "Cyber Management and Governance",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KV"
     ]
   },
   {
@@ -37101,13 +37865,62 @@
     "title": "Cyber Threats and Crime",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KV"
+      "KR"
     ]
   },
   {
     "code": "ZZCO5001",
     "title": "Foundational Counselling Skills",
+    "uoc": 6,
+    "terms": [
+      "KN"
+    ]
+  },
+  {
+    "code": "ZZCO5002",
+    "title": "Ethics in Counselling Practice",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
+    "code": "ZZCO5003",
+    "title": "Mental Health, Trauma and Resilience",
+    "uoc": 6,
+    "terms": [
+      "KF",
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZCO5004",
+    "title": "Counselling in a Diverse World",
+    "uoc": 6,
+    "terms": [
+      "KB",
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZCO5005",
+    "title": "Applied Counselling Approaches",
+    "uoc": 6,
+    "terms": [
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZCO5007",
+    "title": "Counselling for Grief and Loss",
+    "uoc": 6,
+    "terms": [
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZCO5008",
+    "title": "Advanced Counselling Practice",
     "uoc": 6,
     "terms": [
       "KV"
@@ -37136,7 +37949,8 @@
     "title": "Security Engineering Capstone Project",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
     ]
   },
   {
@@ -37144,16 +37958,15 @@
     "title": "Advanced Penetration Testing",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KV"
+      "KR"
     ]
   },
   {
     "code": "ZZEN9213",
-    "title": "Penetration Testing",
+    "title": "Penetration Testing​",
     "uoc": 6,
     "terms": [
-      "KR"
+      "KN"
     ]
   },
   {
@@ -37165,19 +37978,11 @@
     ]
   },
   {
-    "code": "ZZEN9215",
-    "title": "Reverse Engineering",
-    "uoc": 6,
-    "terms": [
-      "KR"
-    ]
-  },
-  {
     "code": "ZZEN9216",
     "title": "Fundamentals of Coding: C and Assembler",
     "uoc": 6,
     "terms": [
-      "KF"
+      "KB"
     ]
   },
   {
@@ -37185,7 +37990,7 @@
     "title": "Operating System Fundamentals for Security",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KF"
     ]
   },
   {
@@ -37214,8 +38019,8 @@
     ]
   },
   {
-    "code": "ZZLJ8100",
-    "title": "Law, Regulation and Ethics",
+    "code": "ZZHE5001",
+    "title": "Healthcare Governance for Project Management",
     "uoc": 6,
     "terms": [
       "KB",
@@ -37223,11 +38028,37 @@
     ]
   },
   {
+    "code": "ZZHE5002",
+    "title": "Healthcare Project Implementation",
+    "uoc": 6,
+    "terms": [
+      "KF",
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZHE5003",
+    "title": "Health Service Improvement",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
+    "code": "ZZLJ8100",
+    "title": "Law, Regulation and Ethics",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
     "code": "ZZLJ8211",
     "title": "Corporate Governance and Leadership",
     "uoc": 6,
     "terms": [
-      "KJ"
+      "KB",
+      "KR"
     ]
   },
   {
@@ -37235,7 +38066,24 @@
     "title": "Commercial Contract Law",
     "uoc": 6,
     "terms": [
-      "KN"
+      "KF",
+      "KV"
+    ]
+  },
+  {
+    "code": "ZZLJ8216",
+    "title": "Regulation of AI Systems",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
+    "code": "ZZLJ8300",
+    "title": "Business Law Research Project",
+    "uoc": 6,
+    "terms": [
+      "KV"
     ]
   },
   {
@@ -37371,8 +38219,33 @@
     ]
   },
   {
+    "code": "ZZSC5111",
+    "title": "Behaviour in Organisations",
+    "uoc": 6,
+    "terms": [
+      "KF",
+      "KR"
+    ]
+  },
+  {
+    "code": "ZZSC5112",
+    "title": "Research and Evidence in Organisations",
+    "uoc": 6,
+    "terms": [
+      "KJ"
+    ]
+  },
+  {
     "code": "ZZSC5113",
     "title": "Behavioural Science and Decision Making",
+    "uoc": 6,
+    "terms": [
+      "KN"
+    ]
+  },
+  {
+    "code": "ZZSC5115",
+    "title": "Behavioural Science and Digital Disruption in Organisations",
     "uoc": 6,
     "terms": [
       "KV"
@@ -37383,8 +38256,7 @@
     "title": "Regression Analysis for Data Scientists",
     "uoc": 6,
     "terms": [
-      "KB",
-      "KN"
+      "KB"
     ]
   },
   {
